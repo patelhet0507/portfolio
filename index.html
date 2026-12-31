@@ -3,113 +3,108 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Het Patel — Full-Stack Developer & Systems Engineer</title>
+  <title>Het Patel — Software Engineer · AI, Full-Stack &amp; Cloud Systems</title>
 
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Personal digital portfolio of Het Patel — Integrated B.Tech in CS & AM + M.Tech in Cloud Computing student at Adani University. Specialized in backend engineering, cloud computing, system design, and AI tooling.">
-  <meta name="keywords" content="Het Patel, Full-Stack Developer, Cloud Computing, Backend Engineer, System Design, Adani University, Rentalease">
+  <meta name="description" content="Het Patel — Computer Science &amp; Applied Mathematics and Cloud Computing student at Adani University. Full-stack engineer building MarketPulseAI, English Yatra, TRACE, DeedFlow and Rentalease across AI/ML, Android, browser automation and cloud systems.">
+  <meta name="keywords" content="Het Patel, Software Engineer, AI, Machine Learning, Full-Stack, Cloud Computing, MarketPulseAI, English Yatra, TRACE, DeedFlow, Rentalease, Adani University">
   <meta name="author" content="Het Patel">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://patelhet0507.github.io/portfolio/">
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Het Patel — Full-Stack Developer & Systems Engineer">
-  <meta property="og:description" content="Portfolio of Het Patel featuring Rentalease SaaS, backend architecture, cloud engineering, and interactive terminal.">
+  <meta property="og:title" content="Het Patel — Software Engineer · AI, Full-Stack &amp; Cloud Systems">
+  <meta property="og:description" content="Engineering real-world software across AI/ML, native Android, browser automation and cloud backend systems.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://patelhet0507.github.io/portfolio/">
   <meta property="og:site_name" content="Het Patel Portfolio">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Het Patel — Developer Portfolio">
-  <meta name="twitter:description" content="Integrated B.Tech CS & AM + M.Tech Cloud Computing student at Adani University. Projects, backend systems, and interactive terminal.">
+  <meta name="twitter:title" content="Het Patel — Software Engineer">
+  <meta name="twitter:description" content="MarketPulseAI · English Yatra · TRACE · DeedFlow · Rentalease — real-world software by Het Patel.">
 
-  <!-- Typography: Syne (Display), Inter (Body), JetBrains Mono (Technical) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Structured Data (JSON-LD) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/sections.css">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Het Patel",
     "url": "https://patelhet0507.github.io/portfolio/",
-    "sameAs": [
-      "https://github.com/patelhet0507",
-      "https://www.linkedin.com/in/het-patel-6b2514376",
-      "https://leetcode.com/u/patelhet0507"
-    ],
-    "jobTitle": "Full-Stack Developer & Cloud Systems Student",
-    "alumniOf": {
-      "@type": "CollegeOrUniversity",
-      "name": "Adani University"
-    },
-    "knowsAbout": ["Full-Stack Web Development", "Cloud Computing", "Backend Architecture", "System Design", "FastAPI", "React", "Firebase"]
+    "sameAs": ["https://github.com/patelhet0507", "https://www.linkedin.com/in/het-patel-6b2514376", "https://leetcode.com/u/patelhet0507"],
+    "jobTitle": "Software Engineer · CS & Applied Mathematics / Cloud Computing Student",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Adani University" },
+    "knowsAbout": ["Full-Stack Engineering", "Artificial Intelligence", "Machine Learning", "Cloud Computing", "Backend Architecture", "Android Development", "Browser Automation", "System Design"]
   }
   </script>
-
-  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
-  <!-- Accessibility Skip Link -->
   <a href="#main" class="skip-link">Skip to main content</a>
   <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
 
-  <!-- Header -->
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container">
       <div class="nav-wrap">
-        <a href="#hero" class="brand">
-          <span class="brand-status-dot" aria-hidden="true"></span>
+        <a href="#hero" class="brand" aria-label="Het Patel — home">
+          <span class="brand-mark" aria-hidden="true">HP</span>
           HET PATEL
+          <span class="brand-status-dot" aria-hidden="true"></span>
         </a>
 
-        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
 
         <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
-          <a href="#about" class="nav-link"><span>01.</span> About</a>
-          <a href="#projects" class="nav-link"><span>02.</span> Projects</a>
-          <a href="#experience" class="nav-link"><span>03.</span> Experience</a>
-          <a href="#skills" class="nav-link"><span>04.</span> Stack</a>
-          <a href="#terminal" class="nav-link"><span>05.</span> Terminal</a>
-          <a href="#contact" class="nav-link"><span>06.</span> Contact</a>
+          <a href="#about" class="nav-link"><span>01</span> About</a>
+          <a href="#projects" class="nav-link"><span>02</span> Projects</a>
+          <a href="#stack" class="nav-link"><span>03</span> Stack</a>
+          <a href="#experience" class="nav-link"><span>04</span> Experience</a>
+          <a href="#terminal" class="nav-link"><span>05</span> Terminal</a>
+          <a href="#contact" class="nav-link"><span>06</span> Contact</a>
         </nav>
 
-        <a href="#contact" class="nav-cta">Connect</a>
+        <div class="nav-right">
+          <a href="assets/Het-Patel-Resume.pdf" class="nav-resume" download>RESUME ↓</a>
+        </div>
       </div>
     </div>
   </header>
 
-  <!-- Main Content -->
   <main id="main">
 
-    <!-- HERO SECTION -->
-    <section id="hero" class="hero-section" aria-labelledby="hero-title">
+    <!-- ==================== HERO ==================== -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
       <div class="container">
-        <div class="hero-editorial-grid">
+        <div class="hero-layout">
           <div>
-            <div class="hero-meta-strip">
-              <span class="status-badge">Available for Internships &amp; Roles</span>
-              <span>Ahmedabad, India</span>
+            <div class="hero-meta">
+              <span class="status-pill"><i aria-hidden="true"></i> Available for Internships &amp; Roles</span>
+              <span>AHMEDABAD, INDIA</span>
             </div>
 
-            <h1 id="hero-title" class="hero-title">
-              Building backend systems <em>&amp; product architecture.</em>
+            <h1 id="hero-title" class="hero-name">
+              <span class="line"><span>HET</span></span>
+              <span class="line"><span>PATEL</span></span>
             </h1>
 
-            <p class="hero-lead">
-              Hi, I'm <strong>Het Patel</strong> — an Integrated <strong>B.Tech in Computer Science &amp; Applied Mathematics + M.Tech in Cloud Computing</strong> student at <strong>Adani University</strong>. I engineer full-stack platforms, cloud backend services, and AI tooling.
+            <p class="hero-statement">
+              I engineer <strong>full-stack software, AI/ML systems and cloud infrastructure</strong> — from quantitative market intelligence to native Android products and browser automation.
             </p>
+            <p class="hero-subline">CS &amp; APPLIED MATHEMATICS · M.TECH CLOUD COMPUTING · ADANI UNIVERSITY</p>
 
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">View Featured Projects →</a>
-              <a href="#terminal" class="btn btn-secondary">Open Terminal</a>
+              <a href="#projects" class="btn btn-accent magnetic">Explore Projects →</a>
+              <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">GitHub ↗</a>
+              <a href="assets/Het-Patel-Resume.pdf" class="btn btn-ghost magnetic" download>Resume ↓</a>
             </div>
 
-            <div class="social-links">
+            <div class="hero-socials" aria-label="Social links">
               <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer">GitHub</a>
               <span>/</span>
               <a href="https://www.linkedin.com/in/het-patel-6b2514376" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -120,496 +115,451 @@
             </div>
           </div>
 
-          <!-- Hero Technical Snapshot -->
-          <div class="hero-tech-card">
-            <div class="tech-card-header">
-              <span>developer.profile</span>
-              <span>2026</span>
+          <div class="hero-stage" id="hero-stage" aria-label="Interactive holographic computing core visualization">
+            <div class="hero-corner tl"></div><div class="hero-corner tr"></div>
+            <div class="hero-corner bl"></div><div class="hero-corner br"></div>
+
+            <div class="hero-fallback" aria-hidden="true">
+              <svg viewBox="0 0 400 400" fill="none">
+                <circle cx="200" cy="200" r="140" stroke="#34d399" stroke-opacity="0.18"/>
+                <circle cx="200" cy="200" r="106" stroke="#22d3ee" stroke-opacity="0.22" stroke-dasharray="4 8"/>
+                <polygon points="200,80 304,140 304,260 200,320 96,260 96,140" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2"/>
+                <polygon points="200,110 278,155 278,245 200,290 122,245 122,155" stroke="#22d3ee" stroke-opacity="0.38"/>
+                <path d="M200 80L200 320M96 140L304 260M304 140L96 260" stroke="#34d399" stroke-opacity="0.18"/>
+                <circle cx="200" cy="80" r="3.5" fill="#34d399"/><circle cx="304" cy="140" r="3.5" fill="#34d399"/>
+                <circle cx="304" cy="260" r="3.5" fill="#34d399"/><circle cx="200" cy="320" r="3.5" fill="#34d399"/>
+                <circle cx="96" cy="260" r="3.5" fill="#34d399"/><circle cx="96" cy="140" r="3.5" fill="#34d399"/>
+              </svg>
             </div>
-            <div class="meta-list">
-              <div class="meta-item">
-                <span class="meta-label">Program</span>
-                <span class="meta-val">Integrated B.Tech + M.Tech</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-label">Institution</span>
-                <span class="meta-val">Adani University</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-label">Disciplines</span>
-                <span class="meta-val">CS &amp; Applied Math / Cloud Computing</span>
-              </div>
-              <div class="meta-item">
-                <span class="meta-label">Core Focus</span>
-                <span class="meta-val">Backend Engineering • Cloud Architecture</span>
-              </div>
-            </div>
+            <canvas id="hero-canvas" aria-hidden="true"></canvas>
+            <div class="hero-stage-label"><b>HOLOGRAPHIC CORE</b>3D · WEBGL · POINTER-REACTIVE</div>
           </div>
         </div>
       </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
+        <span>SCROLL</span>
+        <span class="scroll-cue-track"></span>
+      </a>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- ==================== ABOUT ==================== -->
     <section id="about" aria-labelledby="about-title">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-num">01 / OVERVIEW</span>
-          <h2 id="about-title" class="section-title">About &amp; Focus</h2>
+        <div class="section-head reveal">
+          <div class="section-index">01 / IDENTITY</div>
+          <div>
+            <h2 id="about-title" class="section-title">Engineer by craft.<br>Scientist by training.</h2>
+            <p class="section-sub">Computer Science &amp; Applied Mathematics student at Adani University, building software where rigorous problem-solving meets product engineering.</p>
+          </div>
         </div>
 
-        <div class="about-grid">
-          <div class="about-narrative reveal">
+        <div class="about-layout">
+          <div class="about-copy reveal">
+            <h3 class="about-statement">
+              I build <em>real-world software products</em> across AI, full-stack web, native Android and cloud backend systems.
+            </h3>
             <p>
-              I am a student developer centered on software architecture, cloud-native deployments, and practical engineering. My technical foundation combines rigorous theoretical applied mathematics with practical backend systems design.
+              My academic foundation combines <strong>Applied Mathematics</strong> with <strong>Computer Science</strong>, now extending into <strong>M.Tech Cloud Computing</strong> at Adani University. That combination shapes how I approach engineering: model the problem precisely, design resilient systems, and ship interfaces people actually want to use.
             </p>
             <p>
-              Currently completing my dual degree at Adani University, I focus on building maintainable software across full-stack web applications, database management, and local AI model integration.
+              My work spans quantitative research tooling (<strong>MarketPulseAI</strong>), education technology (<strong>English Yatra</strong>), privacy-conscious browser automation (<strong>TRACE</strong>) and production document workflows (<strong>DeedFlow</strong>, <strong>Rentalease</strong>). I care about clean architecture, honest evaluation, performance and details that make software feel deliberate.
+            </p>
+            <p>
+              Current interests: <strong>artificial intelligence &amp; LLMs</strong>, <strong>distributed systems</strong>, <strong>backend architecture</strong>, <strong>system design</strong> and <strong>research-driven engineering</strong>.
             </p>
           </div>
 
-          <div class="focus-list reveal">
-            <div class="focus-card">
-              <div class="focus-title">Backend Architecture</div>
-              <div class="focus-desc">FastAPI, Django, RESTful APIs, data validation, JWT authentication.</div>
+          <div class="identity-viz reveal reveal-delay-1" aria-label="Technical identity visualization">
+            <div class="identity-viz-head"><span>IDENTITY / SYSTEM MAP</span><span>2026</span></div>
+            <div class="identity-orbit">
+              <svg viewBox="0 0 400 370" fill="none" aria-hidden="true">
+                <circle cx="200" cy="185" r="70" stroke="#34d399" stroke-opacity="0.22" stroke-dasharray="3 7"/>
+                <circle cx="200" cy="185" r="135" stroke="#22d3ee" stroke-opacity="0.14"/>
+                <path d="M200 40L200 115M330 120L270 155M320 280L258 240M200 330L200 255M80 280L140 240M70 120L130 155" stroke="#34d399" stroke-opacity="0.24"/>
+                <path d="M200 40L330 120L320 280L200 330L80 280L70 120Z" stroke="#ffffff" stroke-opacity="0.06"/>
+              </svg>
+              <div class="identity-core"><span>HET<br>PATEL</span></div>
+              <div class="identity-node n1">FULL-STACK</div>
+              <div class="identity-node n2">AI / LLMs</div>
+              <div class="identity-node n3">CLOUD SYSTEMS</div>
+              <div class="identity-node n4">BACKEND ARCH</div>
+              <div class="identity-node n5">APPLIED MATH</div>
+              <div class="identity-node n6">PRODUCT DESIGN</div>
             </div>
-            <div class="focus-card">
-              <div class="focus-title">Cloud &amp; Infrastructure</div>
-              <div class="focus-desc">Cloud computing paradigms, Docker containerization, Vercel deployments.</div>
-            </div>
-            <div class="focus-card">
-              <div class="focus-title">Full-Stack Development</div>
-              <div class="focus-desc">React, Next.js, state management, SQL &amp; Firestore persistence.</div>
-            </div>
-            <div class="focus-card">
-              <div class="focus-title">AI &amp; Developer Tools</div>
-              <div class="focus-desc">Local LLM inference via llama.cpp, custom workflow utilities.</div>
-            </div>
+          </div>
+        </div>
+
+        <div class="education-strip reveal">
+          <div class="edu-label">EDUCATION</div>
+          <div>
+            <h3>Adani University</h3>
+            <p>Integrated B.Tech (Computer Science &amp; Applied Mathematics) + M.Tech (Cloud Computing) — Ahmedabad, India.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- FEATURED PROJECTS -->
-    <section id="projects" aria-labelledby="projects-title">
+    <!-- ==================== PROJECTS ==================== -->
+    <section id="projects" class="projects-section" aria-labelledby="projects-title">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-num">02 / SELECTED WORK</span>
-          <h2 id="projects-title" class="section-title">Projects</h2>
-          <p class="section-desc">Flagship AI/ML research, gamified education, and browser automation — plus existing SaaS and game builds.</p>
+        <div class="section-head reveal">
+          <div class="section-index">02 / SELECTED WORK</div>
+          <div>
+            <h2 id="projects-title" class="section-title">Things I've<br>actually built.</h2>
+            <p class="section-sub">Six flagship products across financial AI, education technology, browser automation, document workflows and property management — plus earlier full-stack and game builds.</p>
+          </div>
         </div>
 
-        <!-- Featured Projects: MarketPulseAI, English Yatra, TRACE -->
-        <div class="featured-grid reveal">
-          <article class="fp-card mpai reveal" aria-label="MarketPulseAI">
-            <span class="fp-badge">Flagship</span>
-            <div class="fp-visual">
-              <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice">
-                <rect width="320" height="120" fill="#06070a"/>
-                <g stroke="#0ea5e9" stroke-opacity="0.4" fill="none">
-                  <polyline points="10,100 60,60 110,90 160,40 210,80 260,50" stroke-width="2"/>
-                  <circle cx="60" cy="60" r="3" fill="#0ea5e9"/>
-                  <circle cx="160" cy="40" r="3" fill="#0ea5e9"/>
-                  <circle cx="260" cy="50" r="3" fill="#0ea5e9"/>
+        <!-- FLAGSHIP: MarketPulseAI -->
+        <article class="flagship reveal" aria-labelledby="mpai-title">
+          <div class="flagship-grid">
+            <div>
+              <div class="flagship-tag">FLAGSHIP · AI &amp; FINANCIAL INTELLIGENCE</div>
+              <h3 id="mpai-title">MarketPulseAI</h3>
+              <p>An AI-powered financial market intelligence and quantitative research platform covering Indian and US markets — news ingestion, event mapping, sentiment analysis, abnormal-return detection and research-oriented insights.</p>
+              <div class="flagship-specs">
+                <div><b>DOMAIN</b>Financial Research · ML</div>
+                <div><b>STATUS</b>Implemented · Active</div>
+                <div><b>BACKEND</b>FastAPI · PostgreSQL · Alembic</div>
+                <div><b>FRONTEND</b>React · TypeScript · PWA</div>
+              </div>
+              <div class="stack-row">
+                <span class="stack-chip">Python</span><span class="stack-chip">FastAPI</span>
+                <span class="stack-chip">PostgreSQL</span><span class="stack-chip">React</span>
+                <span class="stack-chip">Machine Learning</span><span class="stack-chip">Telegram Bot API</span>
+              </div>
+              <div class="flagship-actions">
+                <a href="marketpulseai.html" class="btn btn-accent">View Case Study →</a>
+                <a href="https://github.com/patelhet0507/marketpulseai" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View Source Code ↗</a>
+                <a href="https://marketpulseai-gamma.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Live Dashboard ↗</a>
+              </div>
+            </div>
+
+            <div class="preview-frame">
+              <div class="preview-bar">
+                <div class="preview-dots"><i></i><i></i><i></i></div>
+                <span>marketpulseai / research terminal</span>
+                <span>● DATA PIPELINE</span>
+              </div>
+              <div class="preview-tabs" role="tablist" aria-label="MarketPulseAI preview views">
+                <button class="preview-tab active" data-pane="mp-pane-signals" role="tab" aria-selected="true">Signals</button>
+                <button class="preview-tab" data-pane="mp-pane-events" role="tab" aria-selected="false">Event Map</button>
+                <button class="preview-tab" data-pane="mp-pane-eval" role="tab" aria-selected="false">Evaluation</button>
+              </div>
+              <div class="preview-canvas">
+                <div class="preview-pane active" id="mp-pane-signals">
+                  <svg viewBox="0 0 560 290" role="img" aria-label="Illustrative MarketPulseAI analytics dashboard preview">
+                    <rect width="560" height="290" rx="4" fill="#070a10"/>
+                    <g fill="#0e1420" stroke="#1c2636"><rect x="16" y="16" width="122" height="64" rx="3"/><rect x="150" y="16" width="122" height="64" rx="3"/><rect x="284" y="16" width="122" height="64" rx="3"/><rect x="418" y="16" width="126" height="64" rx="3"/></g>
+                    <g font-family="JetBrains Mono" font-size="8" fill="#6b7280"><text x="28" y="34">INDIA / NIFTY</text><text x="162" y="34">US / SPX</text><text x="296" y="34">SENTIMENT</text><text x="430" y="34">ABNORMAL RET.</text></g>
+                    <g font-family="Syne" font-size="18" font-weight="700" fill="#f4f5f7"><text x="28" y="62">+0.84%</text><text x="162" y="62">-0.31%</text><text x="296" y="62">0.62</text><text x="430" y="62">+2.1σ</text></g>
+                    <rect x="16" y="94" width="528" height="180" rx="3" fill="#0b1019" stroke="#1c2636"/>
+                    <g stroke="#1b2736" stroke-width="1"><line x1="16" y1="140" x2="544" y2="140"/><line x1="16" y1="185" x2="544" y2="185"/><line x1="16" y1="230" x2="544" y2="230"/></g>
+                    <path d="M28 236 L70 222 L112 228 L154 196 L196 208 L238 176 L280 188 L322 158 L364 170 L406 142 L448 154 L490 128 L532 138" fill="none" stroke="#38bdf8" stroke-width="2"/>
+                    <path d="M28 244 L70 240 L112 234 L154 236 L196 222 L238 226 L280 214 L322 218 L364 202 L406 208 L448 196 L490 192 L532 188" fill="none" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4 4"/>
+                    <g fill="#38bdf8"><circle cx="154" cy="196" r="3"/><circle cx="322" cy="158" r="3"/><circle cx="490" cy="128" r="3"/></g>
+                    <g font-family="JetBrains Mono" font-size="8" fill="#6b7280"><text x="28" y="112">BENCHMARK-ADJUSTED RETURN SERIES · ILLUSTRATIVE</text><text x="420" y="112">UTC · IN / US</text></g>
+                  </svg>
+                </div>
+                <div class="preview-pane" id="mp-pane-events">
+                  <svg viewBox="0 0 560 290" role="img" aria-label="Illustrative MarketPulseAI event mapping view">
+                    <rect width="560" height="290" rx="4" fill="#070a10"/>
+                    <g stroke="#1c2636" stroke-dasharray="3 5"><line x1="150" y1="145" x2="280" y2="70"/><line x1="150" y1="145" x2="290" y2="145"/><line x1="150" y1="145" x2="280" y2="220"/><line x1="280" y1="70" x2="420" y2="110"/><line x1="290" y1="145" x2="420" y2="110"/><line x1="280" y1="220" x2="420" y2="190"/></g>
+                    <g font-family="JetBrains Mono" font-size="8"><rect x="24" y="122" width="126" height="46" rx="3" fill="#0e1722" stroke="#38bdf8"/><text x="36" y="142" fill="#38bdf8">EVENT SOURCE</text><text x="36" y="158" fill="#9ca3af">GDELT / SEC / RSS</text><rect x="270" y="48" width="118" height="44" rx="3" fill="#0e1722" stroke="#34d399"/><text x="282" y="68" fill="#34d399">ENTITY GRAPH</text><text x="282" y="84" fill="#9ca3af">DIRECT / SECTOR</text><rect x="270" y="123" width="118" height="44" rx="3" fill="#0e1722" stroke="#34d399"/><text x="282" y="143" fill="#34d399">INFERENCE</text><text x="282" y="159" fill="#9ca3af">FINBERT / XGBOOST</text><rect x="270" y="198" width="118" height="44" rx="3" fill="#0e1722" stroke="#34d399"/><text x="282" y="218" fill="#34d399">REVIEW QUEUE</text><text x="282" y="234" fill="#9ca3af">AUDIT HISTORY</text><rect x="418" y="90" width="122" height="110" rx="3" fill="#0e1722" stroke="#22d3ee"/><text x="430" y="112" fill="#22d3ee">PREDICTIONS</text><text x="430" y="132" fill="#9ca3af">IMMUTABLE</text><text x="430" y="152" fill="#9ca3af">OUTCOME MATURITY</text><text x="430" y="172" fill="#9ca3af">EVALUATION</text></g>
+                    <text x="24" y="268" font-family="JetBrains Mono" font-size="8" fill="#6b7280">ARCHITECTURE DIAGRAM · ILLUSTRATIVE PREVIEW (NOT A LIVE SCREENSHOT)</text>
+                  </svg>
+                </div>
+                <div class="preview-pane" id="mp-pane-eval">
+                  <svg viewBox="0 0 560 290" role="img" aria-label="Illustrative MarketPulseAI evaluation view">
+                    <rect width="560" height="290" rx="4" fill="#070a10"/>
+                    <text x="24" y="34" font-family="JetBrains Mono" font-size="8" fill="#6b7280">RESEARCH VALIDATION · SAMPLE-SIZE GATED</text>
+                    <g font-family="JetBrains Mono" font-size="9" fill="#f4f5f7">
+                      <rect x="24" y="52" width="512" height="32" rx="2" fill="#0e1420"/><text x="38" y="72" fill="#6b7280">MODEL</text><text x="200" y="72" fill="#6b7280">HORIZON</text><text x="310" y="72" fill="#6b7280">STATUS</text><text x="420" y="72" fill="#6b7280">CALIBRATION</text>
+                      <text x="38" y="110">HEURISTIC BASELINE</text><text x="200" y="110">1D</text><text x="310" y="110" fill="#34d399">EVALUATED</text><text x="420" y="110">UNCALIBRATED</text>
+                      <text x="38" y="148">FINBERT SENTIMENT</text><text x="200" y="148">3D</text><text x="310" y="148" fill="#38bdf8">WAITING</text><text x="420" y="148">UNCALIBRATED</text>
+                      <text x="38" y="186">XGBOOST ENSEMBLE</text><text x="200" y="186">5D</text><text x="310" y="186" fill="#f5b642">EXPERIMENT</text><text x="420" y="186">UNCALIBRATED</text>
+                    </g>
+                    <g stroke="#1c2636"><line x1="24" y1="92" x2="536" y2="92"/><line x1="24" y1="126" x2="536" y2="126"/><line x1="24" y1="164" x2="536" y2="164"/><line x1="24" y1="202" x2="536" y2="202"/></g>
+                    <text x="24" y="240" font-family="JetBrains Mono" font-size="8" fill="#6b7280">RESEARCH OUTPUTS ONLY · NO TRADE EXECUTION · NOT INVESTMENT ADVICE</text>
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- PAIRED SHOWCASES: English Yatra + TRACE -->
+        <div class="project-duo">
+          <article class="showcase ey reveal" aria-labelledby="ey-title">
+            <div class="showcase-visual">
+              <span class="showcase-index">02 / EDUCATION TECHNOLOGY</span>
+              <svg viewBox="0 0 560 290" role="img" aria-label="Illustrative English Yatra Android interface preview">
+                <rect width="560" height="290" fill="none"/>
+                <g transform="translate(190,18)">
+                  <rect x="0" y="0" width="180" height="256" rx="24" fill="#141a20" stroke="#f5b642" stroke-opacity="0.45" stroke-width="1.5"/>
+                  <rect x="62" y="10" width="56" height="5" rx="2.5" fill="#3a424c"/>
+                  <text x="20" y="44" font-family="Syne" font-size="15" font-weight="800" fill="#f4f5f7">English Yatra</text>
+                  <text x="20" y="60" font-family="JetBrains Mono" font-size="7" fill="#f5b642">LEVEL 03 · DAILY PRACTICE</text>
+                  <rect x="20" y="74" width="140" height="8" rx="4" fill="#2a313b"/><rect x="20" y="74" width="96" height="8" rx="4" fill="#f5b642"/>
+                  <rect x="20" y="94" width="140" height="54" rx="8" fill="#1b222a" stroke="#f5b642" stroke-opacity="0.25"/>
+                  <text x="32" y="114" font-family="Inter" font-size="9" fill="#f4f5f7">"How was your day?"</text>
+                  <text x="32" y="132" font-family="Inter" font-size="8" fill="#a1a7b3">તમારો દિવસ કેવો રહ્યો?</text>
+                  <rect x="20" y="158" width="66" height="28" rx="5" fill="#f5b642" fill-opacity="0.18" stroke="#f5b642" stroke-opacity="0.5"/>
+                  <text x="32" y="176" font-family="JetBrains Mono" font-size="7" fill="#f5b642">🎙 SPEAK</text>
+                  <rect x="94" y="158" width="66" height="28" rx="5" fill="#1b222a" stroke="#3a424c"/>
+                  <text x="106" y="176" font-family="JetBrains Mono" font-size="7" fill="#a1a7b3">✦ AI TUTOR</text>
+                  <rect x="20" y="200" width="140" height="36" rx="6" fill="#1b222a" stroke="#3a424c"/>
+                  <text x="32" y="222" font-family="JetBrains Mono" font-size="7" fill="#a1a7b3">⚡ 14-DAY STREAK · 240 XP</text>
                 </g>
               </svg>
             </div>
-            <div class="fp-body">
-              <div class="fp-kicker">AI · Financial Technology</div>
-              <h3 class="fp-title">MarketPulseAI</h3>
-              <div class="fp-category">Market Intelligence · ML Research Platform</div>
-              <p class="fp-desc">AI-powered financial market intelligence and quantitative research platform for Indian and US markets. Key features: RSI, moving averages, volatility, anomaly detection, ML research, Telegram alerts.</p>
-              <div class="fp-tags"><span class="fp-tag">Python</span><span class="fp-tag">FastAPI</span><span class="fp-tag">PostgreSQL</span><span class="fp-tag">React</span></div>
-              <div class="fp-status research">Status: Implemented</div>
-              <div class="fp-links">
-                <a href="marketpulseai.html" class="fp-link details">View Details →</a>
-                <a href="https://github.com/patelhet0507/marketpulseai" class="fp-link source" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+            <div class="showcase-body">
+              <div class="showcase-kicker">NATIVE ANDROID · GAMIFIED LEARNING</div>
+              <h4 id="ey-title">English Yatra</h4>
+              <p>A bilingual Gujarati → English learning Android app with progressive levels, voice practice, AI roleplay, structured lessons and Firebase-powered progress tracking.</p>
+              <div class="stack-row">
+                <span class="stack-chip">Kotlin</span><span class="stack-chip">Jetpack Compose</span>
+                <span class="stack-chip">Firebase</span><span class="stack-chip">Firebase AI Logic</span>
+              </div>
+              <div class="showcase-actions">
+                <a href="english-yatra.html" class="project-btn">View Case Study →</a>
+                <a href="https://github.com/patelhet0507/English-Yatra" target="_blank" rel="noopener noreferrer" class="project-btn source">View Source Code ↗</a>
               </div>
             </div>
           </article>
 
-          <article class="fp-card ey reveal" aria-label="English Yatra">
-            <span class="fp-badge">Mobile</span>
-            <div class="fp-visual">
-              <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice">
-                <rect width="320" height="120" fill="#06070a"/>
-                <rect x="70" y="15" width="180" height="90" rx="14" fill="#141722" stroke="#f59e0b" stroke-opacity="0.5"/>
-                <rect x="90" y="35" width="140" height="14" rx="6" fill="#f59e0b" opacity="0.8"/>
-                <rect x="90" y="60" width="120" height="10" rx="5" fill="#141722" stroke="#f59e0b" stroke-opacity="0.4"/>
-                <rect x="90" y="78" width="100" height="10" rx="5" fill="#141722" stroke="#f59e0b" stroke-opacity="0.4"/>
-                <rect x="90" y="96" width="130" height="16" rx="4" fill="#141722" stroke="#f59e0b" stroke-opacity="0.5"/>
+          <article class="showcase trace reveal reveal-delay-1" aria-labelledby="trace-title">
+            <div class="showcase-visual">
+              <span class="showcase-index">03 / DEVELOPER PRODUCTIVITY</span>
+              <svg viewBox="0 0 560 290" role="img" aria-label="Illustrative TRACE browser workflow recording interface">
+                <rect width="560" height="290" fill="none"/>
+                <rect x="55" y="34" width="450" height="222" rx="8" fill="#0e1219" stroke="#a78bfa" stroke-opacity="0.38"/>
+                <rect x="55" y="34" width="450" height="30" rx="8" fill="#161a24"/>
+                <circle cx="72" cy="49" r="4" fill="#ef4444" opacity="0.7"/><circle cx="86" cy="49" r="4" fill="#f59e0b" opacity="0.7"/><circle cx="100" cy="49" r="4" fill="#10b981" opacity="0.7"/>
+                <rect x="122" y="41" width="250" height="16" rx="3" fill="#0a0d12"/>
+                <text x="132" y="52" font-family="JetBrains Mono" font-size="7" fill="#6b7280">app.example.com / workflow</text>
+                <rect x="400" y="41" width="90" height="16" rx="3" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-opacity="0.5"/>
+                <text x="416" y="52" font-family="JetBrains Mono" font-size="7" fill="#a78bfa">● RECORDING</text>
+                <g font-family="JetBrains Mono" font-size="8">
+                  <rect x="72" y="78" width="230" height="162" rx="4" fill="#0a0d12" stroke="#232a36"/>
+                  <text x="84" y="98" fill="#a78bfa">STEP 01</text><text x="142" y="98" fill="#a1a7b3">CLICK [role=button]</text>
+                  <line x1="84" y1="110" x2="290" y2="110" stroke="#232a36"/>
+                  <text x="84" y="130" fill="#a78bfa">STEP 02</text><text x="142" y="130" fill="#a1a7b3">TYPE [name=query]</text>
+                  <line x1="84" y1="142" x2="290" y2="142" stroke="#232a36"/>
+                  <text x="84" y="162" fill="#a78bfa">STEP 03</text><text x="142" y="162" fill="#a1a7b3">WAIT [navigation]</text>
+                  <line x1="84" y1="174" x2="290" y2="174" stroke="#232a36"/>
+                  <text x="84" y="194" fill="#a78bfa">STEP 04</text><text x="142" y="194" fill="#a1a7b3">CLICK [aria-label]</text>
+                  <rect x="84" y="210" width="196" height="20" rx="3" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.3"/>
+                  <text x="94" y="223" fill="#34d399">DOM LOCATORS · NO COOKIES</text>
+                  <rect x="318" y="78" width="172" height="162" rx="4" fill="#0a0d12" stroke="#232a36"/>
+                  <text x="330" y="98" fill="#6b7280">REPLAY CONFIDENCE</text>
+                  <rect x="330" y="112" width="148" height="7" rx="3" fill="#232a36"/><rect x="330" y="112" width="132" height="7" rx="3" fill="#a78bfa"/>
+                  <rect x="330" y="130" width="148" height="7" rx="3" fill="#232a36"/><rect x="330" y="130" width="118" height="7" rx="3" fill="#a78bfa"/>
+                  <rect x="330" y="148" width="148" height="7" rx="3" fill="#232a36"/><rect x="330" y="148" width="140" height="7" rx="3" fill="#a78bfa"/>
+                  <text x="330" y="184" fill="#6b7280">SHARE TOKEN</text>
+                  <text x="330" y="202" fill="#a1a7b3">HMAC-SHA256</text>
+                  <text x="330" y="222" fill="#34d399">ORIGIN VERIFIED</text>
+                </g>
               </svg>
             </div>
-            <div class="fp-body">
-              <div class="fp-kicker">Education Technology · Android</div>
-              <h3 class="fp-title">English Yatra</h3>
-              <div class="fp-category">Gujarati → English · Gamified Learning</div>
-              <p class="fp-desc">Gamified Gujarati-to-English Android app with AI personalization, voice practice and Firebase backend. Key features: progressive levels, lessons, voice practice, AI tutor, gamification.</p>
-              <div class="fp-tags"><span class="fp-tag">Kotlin</span><span class="fp-tag">Jetpack Compose</span><span class="fp-tag">Firebase</span></div>
-              <div class="fp-status building">Status: In Development</div>
-              <div class="fp-links">
-                <a href="english-yatra.html" class="fp-link details">View Details →</a>
-                <a href="https://github.com/patelhet0507/English-Yatra" class="fp-link source" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+            <div class="showcase-body">
+              <div class="showcase-kicker">CHROME EXTENSION · WORKFLOW AUTOMATION</div>
+              <h4 id="trace-title">TRACE</h4>
+              <p>A local-first browser automation platform that records DOM-level interactions into portable workflows, replays them with confidence-based element resolution and shares them securely — without cookies or passwords.</p>
+              <div class="stack-row">
+                <span class="stack-chip">TypeScript</span><span class="stack-chip">Chrome MV3</span>
+                <span class="stack-chip">React</span><span class="stack-chip">FastAPI</span><span class="stack-chip">PostgreSQL</span>
               </div>
-            </div>
-          </article>
-
-          <article class="fp-card trace reveal" aria-label="TRACE">
-            <span class="fp-badge">Dev Tools</span>
-            <div class="fp-visual">
-              <svg viewBox="0 0 320 120" preserveAspectRatio="xMidYMid slice">
-                <rect width="320" height="120" fill="#06070a"/>
-                <rect x="20" y="30" width="150" height="60" rx="8" fill="#141722" stroke="#8b5cf6" stroke-opacity="0.5"/>
-                <rect x="180" y="30" width="120" height="60" rx="8" fill="#141722" stroke="#8b5cf6" stroke-opacity="0.5"/>
-                <path d="M170 60 H180" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="4 3"/>
-                <rect x="25" y="45" width="90" height="6" rx="3" fill="#8b5cf6" opacity="0.7"/>
-                <rect x="25" y="58" width="110" height="6" rx="3" fill="#141722" stroke="#8b5cf6" stroke-opacity="0.4"/>
-                <rect x="185" y="45" width="90" height="6" rx="3" fill="#8b5cf6" opacity="0.7"/>
-                <rect x="185" y="58" width="80" height="6" rx="3" fill="#141722" stroke="#8b5cf6" stroke-opacity="0.4"/>
-              </svg>
-            </div>
-            <div class="fp-body">
-              <div class="fp-kicker">Developer Productivity · Automation</div>
-              <h3 class="fp-title">TRACE</h3>
-              <div class="fp-category">Browser Workflow Automation</div>
-              <p class="fp-desc">Local-first browser automation platform recording DOM-level interactions into reusable, shareable workflows. Key features: DOM recording, intelligent replay, secure sharing, cross-device safe replay.</p>
-              <div class="fp-tags"><span class="fp-tag">TypeScript</span><span class="fp-tag">React</span><span class="fp-tag">FastAPI</span><span class="fp-tag">Chrome Extension</span></div>
-              <div class="fp-status active">Status: Implemented</div>
-              <div class="fp-links">
-                <a href="trace.html" class="fp-link details">View Details →</a>
-                <a href="https://github.com/patelhet0507/trace" class="fp-link source" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+              <div class="showcase-actions">
+                <a href="trace.html" class="project-btn">View Case Study →</a>
+                <a href="https://github.com/patelhet0507/trace" target="_blank" rel="noopener noreferrer" class="project-btn source">View Source Code ↗</a>
               </div>
             </div>
           </article>
         </div>
 
-        <!-- Flagship Project: Rentalease -->
-        <div class="rentalease-hero-box reveal">
-          <div class="rentalease-inner">
-            <div>
-              <div class="project-kicker">Flagship SaaS Build</div>
-              <h3 class="project-hero-title">Rentalease</h3>
-              <p class="project-hero-desc">
-                Rental &amp; property management platform engineered for Indian landlords and property operators. Integrates agreement lifecycle tracking, automated accounting ledgers, invoicing, receivables aging reports, and AI-assisted data Q&amp;A.
-              </p>
-              <div class="tag-row" style="margin-bottom: 24px;">
-                <span class="tag">React</span>
-                <span class="tag">Firebase Auth</span>
-                <span class="tag">Firestore</span>
-                <span class="tag">Vercel</span>
-                <span class="tag">Accounting Engine</span>
-              </div>
-              <div class="project-actions">
-                <a href="https://rentalease.co.in" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live SaaS Platform ↗</a>
-                <a href="https://github.com/patelhet0507/Rental-Module" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Source Code ↗</a>
-              </div>
-            </div>
+        <!-- ENGINEERING ARCHIVE: DeedFlow, Rentalease, Block My Parking -->
+        <div class="archive-head reveal">
+          <h4>Engineering Archive</h4>
+          <span>FULL-STACK PRODUCTS &amp; SYSTEMS</span>
+        </div>
 
-            <!-- Features Card -->
-            <div style="background: rgba(8, 9, 12, 0.7); padding: 24px; border-radius: var(--radius-md); border: 1px solid var(--surface-border);">
-              <div style="font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-main); margin-bottom: 12px;">Core Modules Implemented</div>
-              <ul style="list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88rem; color: var(--text-muted);">
-                <li>• Properties, Tenants &amp; Companies Directory</li>
-                <li>• Lease Agreement Expiry &amp; Renewals</li>
-                <li>• Accounting Vouchers, Ledgers &amp; Invoicing</li>
-                <li>• Receivables Aging Analysis</li>
-                <li>• AI Data Analytics &amp; Q&amp;A Console</li>
-              </ul>
-            </div>
+        <div class="archive-row reveal">
+          <div class="archive-num">04</div>
+          <div class="archive-name">DeedFlow<small>Document Workflow</small></div>
+          <div class="archive-desc">
+            Real estate customer document workflow, transaction tracking, financial control, physical custody and immutable audit management system.
+            <div class="stack-row"><span class="stack-chip">React</span><span class="stack-chip">TypeScript</span><span class="stack-chip">Express</span><span class="stack-chip">PostgreSQL</span><span class="stack-chip">Firebase</span><span class="stack-chip">Gemini AI</span></div>
           </div>
-
-          <!-- Interactive Module Showcase -->
-          <div class="case-study-interactive">
-            <div class="tab-bar">
-              <button class="tab-item active" data-tab="pane-overview">Overview</button>
-              <button class="tab-item" data-tab="pane-tenants">Tenants &amp; Agreements</button>
-              <button class="tab-item" data-tab="pane-accounting">Accounting &amp; Ledger</button>
-              <button class="tab-item" data-tab="pane-ai">AI Q&amp;A Console</button>
-            </div>
-
-            <div class="tab-content-pane active" id="pane-overview">
-              <div style="color: var(--text-dim); margin-bottom: 8px;">// RENTALEASE SYSTEM STATUS: ACTIVE</div>
-              <div>Properties Managed: 48 | Active Agreements: 62 | Collection Status: 94.2%</div>
-            </div>
-
-            <div class="tab-content-pane" id="pane-tenants">
-              <div style="color: var(--text-dim); margin-bottom: 8px;">// AGREEMENT STATUS MONITOR</div>
-              <table class="mockup-table">
-                <thead>
-                  <tr>
-                    <th>PROPERTY</th>
-                    <th>TENANT</th>
-                    <th>EXPIRY</th>
-                    <th>STATUS</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Sun Real Heights #402</td>
-                    <td>Aarav Sharma</td>
-                    <td>15 NOV 2026</td>
-                    <td style="color:var(--accent)">ACTIVE</td>
-                  </tr>
-                  <tr>
-                    <td>Greenwood Villa #12</td>
-                    <td>Rohan Patel</td>
-                    <td>20 OCT 2026</td>
-                    <td style="color:#f59e0b">RENEWAL DUE</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div class="tab-content-pane" id="pane-accounting">
-              <div style="color: var(--text-dim); margin-bottom: 8px;">// FINANCIAL SUMMARY &amp; AGING</div>
-              <div>Invoiced Total: ₹ 14,20,000 | Received: ₹ 13,50,000 | Receivables Aging (&gt;30d): ₹ 70,000</div>
-            </div>
-
-            <div class="tab-content-pane" id="pane-ai">
-              <div style="color: var(--text-dim); margin-bottom: 8px;">// AI ANALYTICS ENGINE</div>
-              <div style="color: var(--accent);">&gt; Prompt: "Identify pending renewal notices due next month."</div>
-              <div style="color: var(--text-muted); margin-top: 4px;">Result: 3 agreements found. Dispatch notifications prepared.</div>
-            </div>
+          <div class="archive-links">
+            <a href="https://deedflow-one.vercel.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+            <a href="https://github.com/patelhet0507/deedflow" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
           </div>
         </div>
 
-        <!-- Stack of Secondary Projects -->
-        <div class="projects-stack">
+        <div class="archive-row reveal">
+          <div class="archive-num">05</div>
+          <div class="archive-name">Rentalease<small>Property Management SaaS</small></div>
+          <div class="archive-desc">
+            Rental and property agreement management platform with property/tenant directory, lease lifecycle tracking, accounting vouchers, ledgers, invoicing, receivables aging and AI-assisted data Q&amp;A.
+            <div class="stack-row"><span class="stack-chip">React</span><span class="stack-chip">Firebase Auth</span><span class="stack-chip">Firestore</span><span class="stack-chip">Vercel</span></div>
+          </div>
+          <div class="archive-links">
+            <a href="https://rentalease.co.in" target="_blank" rel="noopener noreferrer">Live SaaS Platform ↗</a>
+            <a href="https://github.com/patelhet0507/Rental-Module" target="_blank" rel="noopener noreferrer">View Source Code ↗</a>
+          </div>
+        </div>
 
-          <!-- Kaccho Phool -->
-          <article class="project-card reveal">
-            <div>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); margin-bottom: 8px;">Android &amp; Multiplayer Game</div>
-              <h3 class="project-card-title">Kaccho Phool</h3>
-              <p class="project-card-desc">
-                Traditional trick-taking card game Android application built with Kotlin and Jetpack Compose. Supports real-time multiplayer lobbies, AI bot opponents, and Firebase Realtime Database synchronization.
-              </p>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim); margin-bottom: 16px;">
-                Team: Het Patel, Shubham Patel, Milin Patel, Vansh Parmar, Vraj Soni, Rushi Patel, Karma Patel
-              </div>
-              <div class="tag-row">
-                <span class="tag">Kotlin</span>
-                <span class="tag">Jetpack Compose</span>
-                <span class="tag">Firebase RTDB</span>
-              </div>
-            </div>
-            <div class="project-card-links">
-              <a href="https://kacchooisdaphoolisda.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">Live Site ↗</a>
-              <a href="https://github.com/patelhet0507/kacchooisdaphoolisda" target="_blank" rel="noopener noreferrer" class="project-link-btn">GitHub Repo ↗</a>
+        <div class="archive-row reveal">
+          <div class="archive-num">06</div>
+          <div class="archive-name">Block My Parking<small>Residential Parking Platform</small></div>
+          <div class="archive-desc">
+            Residential parking management platform concept focused on role-based access, parking allocation and administrative workflows. No public repository is currently linked to this project.
+            <div class="stack-row"><span class="stack-chip">Role-Based Access</span><span class="stack-chip">Allocation Workflows</span><span class="stack-chip">Admin Panel</span></div>
+          </div>
+          <div class="archive-links">
+            <span class="archive-note">SOURCE NOT PUBLICLY LINKED</span>
+          </div>
+        </div>
+
+        <!-- Prior builds (preserved working links) -->
+        <div class="prior-grid reveal">
+          <article class="prior-card">
+            <span class="eyebrow">ANDROID · MULTIPLAYER</span>
+            <h5>Kaccho Phool</h5>
+            <p>Traditional trick-taking card game with real-time multiplayer lobbies, AI bot opponents and Firebase Realtime Database sync.</p>
+            <div class="stack-row"><span class="stack-chip">Kotlin</span><span class="stack-chip">Compose</span><span class="stack-chip">Firebase RTDB</span></div>
+            <div class="prior-links">
+              <a href="https://kacchooisdaphoolisda.vercel.app/" target="_blank" rel="noopener noreferrer">Live Site ↗</a>
+              <a href="https://github.com/patelhet0507/kacchooisdaphoolisda" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
           </article>
-
-          <!-- TransitOps -->
-          <article class="project-card reveal">
-            <div>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim); margin-bottom: 8px;">Odoo Hackathon Project</div>
-              <h3 class="project-card-title">TransitOps</h3>
-              <p class="project-card-desc">
-                Logistics &amp; fleet operations management system built for the Odoo Hackathon. Includes asset tracking, trip logs, vehicle maintenance schedules, and CSV export utilities.
-              </p>
-              <div class="tag-row">
-                <span class="tag">Django</span>
-                <span class="tag">Tailwind CSS</span>
-                <span class="tag">Chart.js</span>
-                <span class="tag">PostgreSQL</span>
-              </div>
-            </div>
-            <div class="project-card-links">
-              <a href="https://odoo-hackathon-wheat.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">Live Demo ↗</a>
-              <a href="https://github.com/patelhet0507/odoo-hackathon" target="_blank" rel="noopener noreferrer" class="project-link-btn">GitHub Repo ↗</a>
+          <article class="prior-card">
+            <span class="eyebrow">ODOO HACKATHON</span>
+            <h5>TransitOps</h5>
+            <p>Logistics and fleet operations system with asset tracking, trip logs, maintenance schedules and CSV export.</p>
+            <div class="stack-row"><span class="stack-chip">Django</span><span class="stack-chip">PostgreSQL</span><span class="stack-chip">Chart.js</span></div>
+            <div class="prior-links">
+              <a href="https://odoo-hackathon-wheat.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+              <a href="https://github.com/patelhet0507/odoo-hackathon" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
           </article>
-
-          <!-- ShopEase -->
-          <article class="project-card reveal">
-            <div>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim); margin-bottom: 8px;">Full-Stack E-Commerce</div>
-              <h3 class="project-card-title">ShopEase</h3>
-              <p class="project-card-desc">
-                E-commerce application featuring React frontend and FastAPI backend with PostgreSQL database, JWT authentication flows, product catalog, debounced search, and cart workflows.
-              </p>
-              <div class="tag-row">
-                <span class="tag">React</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">PostgreSQL</span>
-                <span class="tag">JWT</span>
-              </div>
-            </div>
-            <div class="project-card-links">
-              <a href="https://shop-ease-final.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link-btn">Live App ↗</a>
-              <a href="https://github.com/patelhet0507/ShopEase_final" target="_blank" rel="noopener noreferrer" class="project-link-btn">GitHub Repo ↗</a>
+          <article class="prior-card">
+            <span class="eyebrow">FULL-STACK E-COMMERCE</span>
+            <h5>ShopEase</h5>
+            <p>React + FastAPI storefront with PostgreSQL, JWT authentication, product catalog, debounced search and cart workflows.</p>
+            <div class="stack-row"><span class="stack-chip">React</span><span class="stack-chip">FastAPI</span><span class="stack-chip">JWT</span></div>
+            <div class="prior-links">
+              <a href="https://shop-ease-final.vercel.app/" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+              <a href="https://github.com/patelhet0507/ShopEase_final" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
           </article>
-
-          <!-- Local AI Chatbot -->
-          <article class="project-card reveal">
-            <div>
-              <div style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-dim); margin-bottom: 8px;">Privacy-First Local LLM</div>
-              <h3 class="project-card-title">Local AI Chatbot</h3>
-              <p class="project-card-desc">
-                Local-first AI chatbot application using FastAPI, React, and llama-cpp-python for GGUF model inference without third-party API dependencies. Includes streaming responses and conversation persistence.
-              </p>
-              <div class="tag-row">
-                <span class="tag">Python</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">React</span>
-                <span class="tag">llama.cpp</span>
-              </div>
-            </div>
-            <div class="project-card-links">
-              <a href="https://github.com/patelhet0507/Local-AI-ChatBot" target="_blank" rel="noopener noreferrer" class="project-link-btn">GitHub Repo ↗</a>
+          <article class="prior-card">
+            <span class="eyebrow">PRIVACY-FIRST LOCAL LLM</span>
+            <h5>Local AI Chatbot</h5>
+            <p>Local-first chatbot using FastAPI, React and llama-cpp-python for GGUF inference with streaming and conversation persistence.</p>
+            <div class="stack-row"><span class="stack-chip">Python</span><span class="stack-chip">React</span><span class="stack-chip">llama.cpp</span></div>
+            <div class="prior-links">
+              <a href="https://github.com/patelhet0507/Local-AI-ChatBot" target="_blank" rel="noopener noreferrer">Source ↗</a>
             </div>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- EXPERIENCE SECTION -->
+    <!-- ==================== TECH UNIVERSE ==================== -->
+    <section id="stack" class="tech-section" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-index">03 / ECOSYSTEM</div>
+          <div>
+            <h2 id="stack-title" class="section-title">Technical universe.</h2>
+            <p class="section-sub">Technologies grouped by the role they play in the systems I build — explore a cluster to see its tools.</p>
+          </div>
+        </div>
+
+        <div class="tech-layout">
+          <div class="tech-stage reveal">
+            <span class="tech-stage-corner">INTERACTIVE CONSTELLATION · HOVER / CLICK</span>
+            <canvas id="tech-canvas" aria-label="Interactive visualization of technology clusters"></canvas>
+          </div>
+          <div class="reveal reveal-delay-1">
+            <div class="tech-readout" id="tech-readout" aria-live="polite"></div>
+            <div class="tech-groups" role="group" aria-label="Technology clusters">
+              <div class="tech-group active" data-group="languages"><i style="background:#34d399"></i> Languages</div>
+              <div class="tech-group" data-group="frontend"><i style="background:#22d3ee"></i> Frontend &amp; Mobile</div>
+              <div class="tech-group" data-group="backend"><i style="background:#38bdf8"></i> Backend &amp; APIs</div>
+              <div class="tech-group" data-group="data"><i style="background:#f5b642"></i> Data &amp; Storage</div>
+              <div class="tech-group" data-group="ai"><i style="background:#a78bfa"></i> AI / ML / RAG</div>
+              <div class="tech-group" data-group="cloud"><i style="background:#fb923c"></i> Cloud &amp; Tooling</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & ACHIEVEMENTS ==================== -->
     <section id="experience" aria-labelledby="experience-title">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-num">03 / EXPERIENCE</span>
-          <h2 id="experience-title" class="section-title">Timeline</h2>
+        <div class="section-head reveal">
+          <div class="section-index">04 / TRAJECTORY</div>
+          <div>
+            <h2 id="experience-title" class="section-title">Experience &amp;<br>recognition.</h2>
+            <p class="section-sub">Internships, hackathons and certifications — presented accurately, without embellishment.</p>
+          </div>
         </div>
 
         <div class="timeline">
-
-
-          <div class="timeline-item reveal">
-            <div class="timeline-top">
-              <div>
-                <div class="role-name">Full Stack Developer Intern</div>
-                <div class="company">RatnaBhumi Developers Limited / Ratna Group (Remote)</div>
-              </div>
-              <div class="date-badge">REMOTE</div>
+          <article class="timeline-item reveal">
+            <div class="timeline-idx">01 /</div>
+            <div>
+              <h3 class="timeline-role">Full Stack Developer Intern</h3>
+              <div class="timeline-org">RatnaBhumi Developers Limited / Ratna Group (Remote)</div>
+              <p class="timeline-desc">Built a Rental &amp; Property Agreement Management System under the guidance of mentor Dhaval Moridhara.</p>
             </div>
-            <p style="font-size: 0.95rem; color: var(--text-muted);">
-              Built a Rental &amp; Property Agreement Management System under the guidance of mentor Dhaval Moridhara.
-            </p>
-          </div>
-
-          <div class="timeline-item reveal">
-            <div class="timeline-top">
-              <div>
-                <div class="role-name">Backend Developer Intern</div>
-                <div class="company">Technoville Consultants / Flamingo Group (Remote)</div>
-              </div>
-              <div class="date-badge">COMPLETED 16 JUL 2026</div>
+            <div class="timeline-date">REMOTE</div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-idx">02 /</div>
+            <div>
+              <h3 class="timeline-role">Backend Developer Intern</h3>
+              <div class="timeline-org">Technoville Consultants / Flamingo Group (Remote)</div>
+              <p class="timeline-desc">Contributed to backend developer operations, API integrations and database maintenance.</p>
             </div>
-            <p style="font-size: 0.95rem; color: var(--text-muted);">
-              Contributed to backend developer operations, API integrations, and database maintenance.
-            </p>
-          </div>
+            <div class="timeline-date">COMPLETED 16 JUL 2026</div>
+          </article>
+        </div>
+
+        <div class="achievements-grid reveal">
+          <div class="achievement-card"><span>01 / HACKATHON</span>Adobe University Hackathon — Round 2 Participation</div>
+          <div class="achievement-card"><span>02 / HACKATHON</span>TVS Credit Hackathon — Round 2 Participation</div>
+          <div class="achievement-card"><span>03 / HACKATHON</span>Smart India Hackathon — Round 2 Application</div>
+          <div class="achievement-card"><span>04 / CERTIFICATION</span>Microsoft Generative AI &amp; Agents Certification</div>
+          <div class="achievement-card"><span>05 / TECHFEST</span>Odoo Techfest Participation</div>
         </div>
       </div>
     </section>
 
-    <!-- SKILLS & ACHIEVEMENTS SECTION -->
-    <section id="skills" aria-labelledby="skills-title">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-num">04 / ECOSYSTEM</span>
-          <h2 id="skills-title" class="section-title">Technical Stack</h2>
-        </div>
-
-        <div class="skills-grid">
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">Languages</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">Python</span>
-              <span class="skill-item">C++</span>
-              <span class="skill-item">C</span>
-              <span class="skill-item">JavaScript</span>
-              <span class="skill-item">TypeScript</span>
-              <span class="skill-item">SQL</span>
-            </div>
-          </div>
-
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">Frontend</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">React</span>
-              <span class="skill-item">Next.js</span>
-              <span class="skill-item">HTML/CSS</span>
-              <span class="skill-item">Tailwind CSS</span>
-            </div>
-          </div>
-
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">Backend</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">FastAPI</span>
-              <span class="skill-item">Django</span>
-              <span class="skill-item">Flask</span>
-              <span class="skill-item">REST APIs</span>
-              <span class="skill-item">JWT</span>
-            </div>
-          </div>
-
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">Databases</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">PostgreSQL</span>
-              <span class="skill-item">Firestore</span>
-              <span class="skill-item">Firebase RTDB</span>
-              <span class="skill-item">SQLite</span>
-            </div>
-          </div>
-
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">Infrastructure &amp; Tools</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">Docker</span>
-              <span class="skill-item">Vercel</span>
-              <span class="skill-item">Git</span>
-              <span class="skill-item">GitHub</span>
-            </div>
-          </div>
-
-          <div class="skill-box reveal">
-            <div class="skill-box-cat">AI / Systems</div>
-            <div class="skill-list-inline">
-              <span class="skill-item">llama.cpp</span>
-              <span class="skill-item">AI Workflow Tooling</span>
-              <span class="skill-item">System Design</span>
-            </div>
-          </div>
-        </div>
-
-        <h3 style="font-family: var(--font-display); font-size: 1.4rem; color: var(--text-main); margin: 60px 0 20px;">
-          Achievements &amp; Hackathons
-        </h3>
-        <div class="achievements-list reveal">
-          <div class="achievement-item">Adobe University Hackathon — Round 2 Participation</div>
-          <div class="achievement-item">TVS Credit Hackathon — Round 2 Participation</div>
-          <div class="achievement-item">Smart India Hackathon — Round 2 Application</div>
-          <div class="achievement-item">Microsoft Generative AI &amp; Agents Certification</div>
-          <div class="achievement-item">Odoo Techfest Participation</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE TERMINAL -->
+    <!-- ==================== TERMINAL ==================== -->
     <section id="terminal" aria-labelledby="terminal-title">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="section-num">05 / INTERACTIVE SHELL</span>
-          <h2 id="terminal-title" class="section-title">Terminal</h2>
+        <div class="section-head reveal">
+          <div class="section-index">05 / SHELL</div>
+          <div>
+            <h2 id="terminal-title" class="section-title">Interactive terminal.</h2>
+            <p class="section-sub">Query the portfolio directly. Type <code>help</code> to list available commands.</p>
+          </div>
         </div>
 
-        <div class="terminal-container reveal">
-          <div class="terminal-bar">
-            <div class="term-dots">
-              <span class="term-dot r"></span>
-              <span class="term-dot y"></span>
-              <span class="term-dot g"></span>
-            </div>
+        <div class="terminal-shell reveal">
+          <div class="terminal-top">
+            <div class="term-dots"><span class="term-dot r"></span><span class="term-dot y"></span><span class="term-dot g"></span></div>
             <span>hetpatel@portfolio:~</span>
-            <div style="width: 30px;"></div>
+            <span>UTF-8</span>
           </div>
-
-          <div class="terminal-body" id="term-body">
-            <div class="term-output" id="term-output">Het Patel Developer Terminal [Version 2026.1]
+          <div class="terminal-body">
+            <div class="term-output" id="term-output">Het Patel Developer Terminal [Version 2026.2]
 Type "help" to list available commands.</div>
             <div class="term-input-row">
               <span class="term-prompt">hetpatel:~$</span>
@@ -620,39 +570,39 @@ Type "help" to list available commands.</div>
       </div>
     </section>
 
-    <!-- CONTACT SECTION -->
+    <!-- ==================== CONTACT ==================== -->
     <section id="contact" aria-labelledby="contact-title">
       <div class="container">
-        <div class="contact-grid">
+        <div class="contact-layout">
           <div class="reveal">
-            <span class="section-num">06 / CONNECT</span>
-            <h2 id="contact-title" class="contact-title">Get in touch.</h2>
-            <p style="font-size: 1.05rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 24px;">
-              Interested in discussing software opportunities, backend engineering, or cloud projects? Drop me a message.
-            </p>
-            <div style="font-family: var(--font-mono); font-size: 0.9rem;">
-              Direct Email: <a href="mailto:patelhet.0507@gmail.com" style="color: var(--accent); text-decoration: none;">patelhet.0507@gmail.com</a>
+            <span class="eyebrow">06 / CONNECT</span>
+            <h2 id="contact-title" class="contact-big">Let's build<br><em>something real.</em></h2>
+            <p class="contact-copy">Interested in discussing software engineering, AI systems, backend architecture or collaboration? Reach out directly or send a message.</p>
+            <a href="mailto:patelhet.0507@gmail.com" class="contact-email">patelhet.0507@gmail.com</a>
+            <div class="hero-socials" style="margin-top:28px">
+              <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <span>/</span>
+              <a href="https://www.linkedin.com/in/het-patel-6b2514376" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <span>/</span>
+              <a href="https://leetcode.com/u/patelhet0507" target="_blank" rel="noopener noreferrer">LeetCode</a>
             </div>
           </div>
 
-          <form id="contact-form" class="contact-form reveal">
+          <form id="contact-form" class="contact-form reveal reveal-delay-1">
             <div class="form-field">
               <label for="name">NAME</label>
               <input type="text" id="name" name="name" required placeholder="Your Name">
             </div>
-
             <div class="form-field">
               <label for="email">EMAIL</label>
               <input type="email" id="email" name="email" required placeholder="name@example.com">
             </div>
-
             <div class="form-field">
               <label for="message">MESSAGE</label>
               <textarea id="message" name="message" required placeholder="Your message..."></textarea>
             </div>
-
-            <button type="submit" class="btn btn-primary" id="submit-btn" style="width: 100%; justify-content: center;">Send Message →</button>
-            <div id="form-msg" style="margin-top: 12px; font-family: var(--font-mono); font-size: 0.82rem; display: none;"></div>
+            <button type="submit" class="btn btn-accent" id="submit-btn" style="width:100%;justify-content:center;">Send Message →</button>
+            <div id="form-msg" role="status" aria-live="polite"></div>
           </form>
         </div>
       </div>
@@ -660,158 +610,21 @@ Type "help" to list available commands.</div>
 
   </main>
 
-  <!-- FOOTER -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-flex">
         <div>HET PATEL — Integrated B.Tech CS &amp; AM + M.Tech Cloud @ Adani University</div>
+        <div class="footer-links">
+          <a href="assets/Het-Patel-Resume.pdf" download>Resume ↓</a>
+          <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="mailto:patelhet.0507@gmail.com">Email ↗</a>
+        </div>
         <div>&copy; 2026 Het Patel</div>
       </div>
     </div>
   </footer>
 
-  <!-- SCRIPT -->
-  <script>
-    (function () {
-      'use strict';
-      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-      // Scroll Progress
-      const scrollBar = document.getElementById('scroll-bar');
-      window.addEventListener('scroll', () => {
-        const y = window.scrollY;
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
-      }, { passive: true });
-
-      // Mobile Menu
-      const mobileToggle = document.getElementById('mobile-toggle');
-      const navLinks = document.getElementById('nav-links');
-      if (mobileToggle && navLinks) {
-        mobileToggle.addEventListener('click', () => {
-          navLinks.classList.toggle('open');
-        });
-      }
-
-      // Case Study Tabs
-      const tabItems = document.querySelectorAll('.tab-item');
-      const tabPanes = document.querySelectorAll('.tab-content-pane');
-      tabItems.forEach(tab => {
-        tab.addEventListener('click', () => {
-          const target = tab.getAttribute('data-tab');
-          tabItems.forEach(t => t.classList.remove('active'));
-          tabPanes.forEach(p => p.classList.remove('active'));
-
-          tab.classList.add('active');
-          const activePane = document.getElementById(target);
-          if (activePane) activePane.classList.add('active');
-        });
-      });
-
-      // Terminal Emulator
-      const termInput = document.getElementById('term-input');
-      const termOutput = document.getElementById('term-output');
-
-      const cmdMap = {
-        help: `Available commands:
-  help       - List options
-  about      - Profile background
-  skills     - Technical stack
-  projects   - Software builds
-  experience - Career timeline
-  education  - Degree & university
-  github     - GitHub profile link
-  linkedin   - LinkedIn profile link
-  leetcode   - LeetCode profile link
-  contact    - Email & messaging
-  clear      - Clear terminal window`,
-        about: 'Het Patel — sophomore full-stack developer & integrated B.Tech (CS & Applied Math) + M.Tech (Cloud Computing) student at Adani University.',
-        skills: 'Languages: Python, C++, C, JS, TS, SQL\nFrontend: React, Next.js, HTML/CSS, Tailwind\nBackend: FastAPI, Django, REST, JWT\nDatabases: PostgreSQL, Firestore, Firebase RTDB, SQLite\nTools: Docker, Vercel, Git, llama.cpp',
-        projects: '1. Rentalease (Production SaaS)\n2. Kaccho Phool (Android/Kotlin Game)\n3. TransitOps (Odoo Hackathon Logistics)\n4. ShopEase (Full-Stack E-Commerce)\n5. Local AI Chatbot (FastAPI + llama.cpp)',
-        experience: 'Cognifyz (Python Intern), RatnaBhumi / Ratna Group (Full Stack Intern), Technoville / Flamingo Group (Backend Intern)',
-        education: 'Integrated B.Tech CS & Applied Mathematics + M.Tech Cloud Computing @ Adani University',
-        github: 'https://github.com/patelhet0507',
-        linkedin: 'https://www.linkedin.com/in/het-patel-6b2514376',
-        leetcode: 'https://leetcode.com/u/patelhet0507',
-        contact: 'Email: patelhet.0507@gmail.com'
-      };
-
-      if (termInput) {
-        termInput.addEventListener('keydown', (e) => {
-          if (e.key === 'Enter') {
-            const raw = termInput.value.trim();
-            const cmd = raw.toLowerCase();
-            termInput.value = '';
-
-            termOutput.textContent += `\n\nhetpatel:~$ ${raw}`;
-
-            if (cmd === 'clear') {
-              termOutput.textContent = 'Terminal cleared. Type "help" for commands.';
-              return;
-            }
-
-            if (cmdMap[cmd]) {
-              termOutput.textContent += `\n${cmdMap[cmd]}`;
-            } else if (cmd !== '') {
-              termOutput.textContent += `\nCommand not found: ${raw}. Type "help" to see options.`;
-            }
-
-            termOutput.parentElement.scrollTop = termOutput.parentElement.scrollHeight;
-          }
-        });
-      }
-
-      // Intersection Observer Reveal
-      if (!prefersReducedMotion) {
-        const observer = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-            }
-          });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-      } else {
-        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
-      }
-
-      // Contact Form
-      const form = document.getElementById('contact-form');
-      const formMsg = document.getElementById('form-msg');
-      const submitBtn = document.getElementById('submit-btn');
-
-      if (form) {
-        form.addEventListener('submit', (e) => {
-          e.preventDefault();
-          submitBtn.disabled = true;
-          submitBtn.textContent = 'Sending...';
-          formMsg.style.display = 'block';
-          formMsg.style.color = 'var(--text-dim)';
-          formMsg.textContent = 'Transmitting message...';
-
-          fetch('https://formspree.io/f/xeeyevyb', {
-            method: 'POST',
-            body: new FormData(form),
-            headers: { Accept: 'application/json' }
-          }).then(res => {
-            if (res.ok) {
-              form.reset();
-              formMsg.style.color = 'var(--accent)';
-              formMsg.textContent = '✓ Message sent successfully.';
-            } else {
-              formMsg.style.color = '#ef4444';
-              formMsg.textContent = '✕ Error sending message. Please email patelhet.0507@gmail.com directly.';
-            }
-          }).catch(() => {
-            formMsg.style.color = '#ef4444';
-            formMsg.textContent = '✕ Network issue. Please email patelhet.0507@gmail.com directly.';
-          }).finally(() => {
-            submitBtn.disabled = false;
-            submitBtn.textContent = 'Send Message →';
-          });
-        });
-      }
-    })();
-  </script>
+  <script src="assets/app.js" defer></script>
+  <script src="assets/hero3d.js" defer></script>
 </body>
 </html>

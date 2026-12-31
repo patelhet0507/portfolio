@@ -26,6 +26,35 @@ Focus areas include:
 
 ## 02 / SELECTED WORK
 
+### ✦ MarketPulseAI — AI Financial Market Intelligence (Flagship)
+* **Type:** AI/ML Quantitative Research Platform (India & US markets)
+* **Live App:** [marketpulseai-gamma.vercel.app](https://marketpulseai-gamma.vercel.app)
+* **Repository:** [patelhet0507/marketpulseai](https://github.com/patelhet0507/marketpulseai)
+* **Case Study:** [marketpulseai.html](https://patelhet0507.github.io/portfolio/marketpulseai.html)
+* **Stack:** Python · FastAPI · PostgreSQL · React · TypeScript · Machine Learning
+* **Key Features:** Keyless news/filing ingestion, event mapping, sentiment analysis, abnormal-return detection, technical indicators, immutable predictions and outcome evaluation, backtesting with leakage guards, Telegram alerts. Research tool only — no trade execution.
+
+### ✦ English Yatra — Gamified Gujarati-to-English Learning
+* **Type:** Native Android Application
+* **Repository:** [patelhet0507/English-Yatra](https://github.com/patelhet0507/English-Yatra)
+* **Case Study:** [english-yatra.html](https://patelhet0507.github.io/portfolio/english-yatra.html)
+* **Stack:** Kotlin · Jetpack Compose · Firebase · Firebase AI Logic (Gemini)
+* **Key Features:** Progressive Levels 0–5+ with dynamic AI level generation, bilingual stories and assessments, voice practice and roleplay, AI tutor, gamification, Google Sign-In sync, admin notifications.
+
+### ✦ TRACE — Browser Workflow Automation
+* **Type:** Local-First Chrome Extension + Web Dashboard
+* **Repository:** [patelhet0507/trace](https://github.com/patelhet0507/trace)
+* **Case Study:** [trace.html](https://patelhet0507.github.io/portfolio/trace.html)
+* **Stack:** TypeScript · Chrome MV3 · React · FastAPI · PostgreSQL
+* **Key Features:** DOM-level interaction recording, confidence-based intelligent replay, cross-device origin-checked replay, sensitive-data exclusion, secure HMAC-hashed sharing.
+
+### ✦ DeedFlow — Real Estate Document Workflow
+* **Type:** Full-Stack Document & Transaction Workflow System
+* **Live App:** [deedflow-one.vercel.app](https://deedflow-one.vercel.app)
+* **Repository:** [patelhet0507/deedflow](https://github.com/patelhet0507/deedflow)
+* **Stack:** React · TypeScript · Express · PostgreSQL · Firebase · Gemini AI
+* **Key Features:** Customer document workflow, transaction tracking, financial control, physical custody, immutable audit management.
+
 ### ✦ Rentalease — Rental & Property Management SaaS
 * **Type:** Flagship Production SaaS Platform
 * **Live App:** [rentalease.co.in](https://rentalease.co.in/)

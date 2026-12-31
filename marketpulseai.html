@@ -29,37 +29,41 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/sections.css">
 </head>
 <body>
 
   <a href="#main" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
 
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container">
       <div class="nav-wrap">
         <a href="index.html#hero" class="brand">
-          <span class="brand-status-dot" aria-hidden="true"></span>
+          <span class="brand-mark" aria-hidden="true">HP</span>
           HET PATEL
+          <span class="brand-status-dot" aria-hidden="true"></span>
         </a>
 
-        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
 
         <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
-          <a href="index.html#about" class="nav-link"><span>01.</span> About</a>
-          <a href="index.html#projects" class="nav-link active"><span>02.</span> Projects</a>
-          <a href="index.html#experience" class="nav-link"><span>03.</span> Experience</a>
-          <a href="index.html#skills" class="nav-link"><span>04.</span> Stack</a>
-          <a href="index.html#terminal" class="nav-link"><span>05.</span> Terminal</a>
-          <a href="index.html#contact" class="nav-link"><span>06.</span> Contact</a>
+          <a href="index.html#about" class="nav-link"><span>01</span> About</a>
+          <a href="index.html#projects" class="nav-link active"><span>02</span> Projects</a>
+          <a href="index.html#stack" class="nav-link"><span>03</span> Stack</a>
+          <a href="index.html#experience" class="nav-link"><span>04</span> Experience</a>
+          <a href="index.html#terminal" class="nav-link"><span>05</span> Terminal</a>
+          <a href="index.html#contact" class="nav-link"><span>06</span> Contact</a>
         </nav>
 
-        <a href="index.html#contact" class="nav-cta">Connect</a>
+        <div class="nav-right">
+          <a href="assets/Het-Patel-Resume.pdf" class="nav-resume" download>RESUME ↓</a>
+        </div>
       </div>
     </div>
   </header>
-
-  <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
 
   <main id="main" class="detail-page">
 
@@ -363,10 +367,12 @@
   <script>
     (function () {
       const scrollBar = document.getElementById('scroll-bar');
+      const header = document.getElementById('site-header');
       window.addEventListener('scroll', () => {
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+        if (scrollBar) scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+        if (header) header.classList.toggle('scrolled', y > 24);
       }, { passive: true });
 
       const mobileToggle = document.getElementById('mobile-toggle');
