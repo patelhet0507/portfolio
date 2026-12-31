@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MarketPulseAI — AI Financial Market Intelligence · Het Patel Portfolio</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="MarketPulseAI: an AI-powered financial market intelligence and quantitative research platform for Indian and US markets — news monitoring, sentiment analysis, abnormal-return detection and Telegram alerts. Built with FastAPI, PostgreSQL, React and machine learning. Research only — not automated trading.">
+  <meta name="keywords" content="MarketPulseAI, AI financial market intelligence, FastAPI, PostgreSQL, React, machine learning, Het Patel, portfolio">
+  <meta name="author" content="Het Patel">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://patelhet0507.github.io/portfolio/marketpulseai.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MarketPulseAI — AI Financial Market Intelligence">
+  <meta property="og:description" content="Case study of MarketPulseAI, an AI-powered financial market intelligence and quantitative research platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://patelhet0507.github.io/portfolio/marketpulseai.html">
+  <meta property="og:site_name" content="Het Patel Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MarketPulseAI — AI Financial Market Intelligence">
+  <meta name="twitter:description" content="Case study of MarketPulseAI, an AI-powered financial market intelligence and quantitative research platform.">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="index.html#hero" class="brand">
+          <span class="brand-status-dot" aria-hidden="true"></span>
+          HET PATEL
+        </a>
+
+        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+          <a href="index.html#about" class="nav-link"><span>01.</span> About</a>
+          <a href="index.html#projects" class="nav-link active"><span>02.</span> Projects</a>
+          <a href="index.html#experience" class="nav-link"><span>03.</span> Experience</a>
+          <a href="index.html#skills" class="nav-link"><span>04.</span> Stack</a>
+          <a href="index.html#terminal" class="nav-link"><span>05.</span> Terminal</a>
+          <a href="index.html#contact" class="nav-link"><span>06.</span> Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-cta">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
+
+  <main id="main" class="detail-page">
+
+    <!-- Detail Header -->
+    <header class="detail-header">
+      <div class="container">
+        <a href="index.html#projects" class="detail-back">← Back to Projects</a>
+
+        <div class="detail-visual" aria-hidden="true">
+          <svg viewBox="0 0 1000 420" preserveAspectRatio="none">
+            <rect width="1000" height="420" fill="#06070a"/>
+            <path d="M0 300 Q 400 60 1000 300 T 0 420 H0 Z" fill="#0ea5e9" fill-opacity="0.09"/>
+            <g stroke="#0ea5e9" stroke-opacity="0.35" fill="none">
+              <polyline points="20 280 90 200 160 260 230 180 300 270 370 200 440 310 510 250 580 330 650 240 720 300 790 220 860 290 930 240 980" stroke-width="2"/>
+              <circle cx="230" cy="180" r="4" fill="#0ea5e9"/>
+              <circle cx="300" cy="270" r="4" fill="#0ea5e9"/>
+              <circle cx="370" cy="200" r="4" fill="#0ea5e9"/>
+              <circle cx="440" cy="310" r="4" fill="#0ea5e9"/>
+              <circle cx="510" cy="250" r="4" fill="#0ea5e9"/>
+              <circle cx="580" cy="330" r="4" fill="#0ea5e9"/>
+              <circle cx="650" cy="240" r="4" fill="#0ea5e9"/>
+              <circle cx="720" cy="300" r="4" fill="#0ea5e9"/>
+              <circle cx="790" cy="220" r="4" fill="#0ea5e9"/>
+              <circle cx="860" cy="290" r="4" fill="#0ea5e9"/>
+              <circle cx="930" cy="240" r="4" fill="#0ea5e9"/>
+            </g>
+            <rect x="60" y="40" width="260" height="40" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="110" width="320" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="150" width="420" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="420" y="110" width="260" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="40" width="220" height="34" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="100" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="150" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="330" width="150" height="16" rx="2" fill="#0ea5e9" opacity="0.9"/>
+            <rect x="240" y="330" width="140" height="16" rx="2" fill="#141722" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <h2 class="detail-kicker">MarketPulseAI · Case Study</h2>
+        <h1 class="detail-title">MarketPulseAI</h1>
+        <p class="detail-lead">
+          AI-powered financial market intelligence and quantitative research platform for market data analysis,
+          event mapping, feature engineering and machine learning experimentation across Indian and US markets.
+        </p>
+        <div class="detail-meta">
+          <span class="detail-meta-item">Financial Technology</span>
+          <span class="detail-meta-item">Research Platform</span>
+          <span class="detail-meta-item">FastAPI · PostgreSQL</span>
+          <span class="detail-meta-item">React · TypeScript</span>
+          <span class="detail-meta-item">Machine Learning</span>
+        </div>
+        <div class="detail-actions">
+          <a href="https://marketpulseai-gamma.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Dashboard ↗</a>
+          <a href="https://github.com/patelhet0507/marketpulseai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Source Code ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="main-content" class="container reveal">
+      <!-- Overview -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">01 /</span> Project Overview</h2>
+        <p class="detail-intro">
+          MarketPulseAI is a research and informational platform that monitors financial markets across India and the
+          United States. It combines market data, news monitoring, machine learning and automated notifications to help
+          users understand market movements and significant financial events.
+        </p>
+        <p>
+          The project is positioned as a flagship AI/ML build demonstrating backend engineering, data processing and
+          cloud infrastructure. It is deliberately a research platform — not an automated trading system — and does not
+          execute trades or provide personalized investment advice.
+        </p>
+      </div>
+
+      <!-- Problem Statement -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">02 /</span> Problem Statement</h2>
+        <p class="detail-section-desc">
+          Retail investors and researchers face fragmented market data across Indian (NSE/BSE) and US exchanges,
+          unstructured financial news, and no unified way to correlate news events with price movements. Manually
+          tracking sentiment, abnormal returns and technical indicators across multiple instruments is time-consuming
+          and error-prone.
+        </p>
+        <p>
+          Why it matters: markets move on information. Without structured ingestion, event detection and historical
+          outcome tracking, research is reactive instead of systematic, and findings cannot be reproduced or validated.
+        </p>
+      </div>
+
+      <!-- Solution -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">03 /</span> Solution</h2>
+        <p class="detail-section-desc">
+          MarketPulseAI builds an end-to-end research pipeline: keyless ingestion from public sources (GDELT, RSS/Atom,
+          SEC EDGAR, Frankfurter FX), event normalization with deduplication and taxonomy, interchangeable AI inference
+          adapters (heuristic baselines, FinBERT, DeBERTa, Qwen, XGBoost), immutable predictions with outcome maturity
+          tracking, and chronological backtesting with leakage guards. A React/PWA dashboard and optional Telegram bot
+          deliver alerts and research insights without executing trades.
+        </p>
+      </div>
+
+      <!-- Key Features -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">04 /</span> Key Features</h2>
+        <ul class="feature-list mpai">
+          <li class="feature-item mpai">
+            <span class="feature-icon">📈</span>
+            <div class="feature-content">
+              <h4>Indian &amp; US market monitoring</h4>
+              <p>Tracks financial instruments across Indian and US exchanges with real-time price and market data pipelines.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🤖</span>
+            <div class="feature-content">
+              <h4>AI-powered market intelligence</h4>
+              <p>Interchangeable inference adapters (heuristic, FinBERT, DeBERTa, Qwen, XGBoost) produce structured research predictions.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">📰</span>
+            <div class="feature-content">
+              <h4>Financial news &amp; event monitoring</h4>
+              <p>Keyless ingestion from GDELT DOC API, public RSS/Atom feeds, SEC EDGAR filings and more.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">💡</span>
+            <div class="feature-content">
+              <h4>Market sentiment analysis</h4>
+              <p>NLP-driven sentiment on news and filings, linked to listed companies with entity relevance scoring.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🎯</span>
+            <div class="feature-content">
+              <h4>Abnormal-return detection</h4>
+              <p>Benchmark-adjusted abnormal returns with prediction lifecycle, outcome maturity engine and scientific evaluation.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">📊</span>
+            <div class="feature-content">
+              <h4>Technical indicators</h4>
+              <p>RSI, moving averages and volatility computed from OHLCV price data with staleness and quality checks.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🔭</span>
+            <div class="feature-content">
+              <h4>Machine learning analysis</h4>
+              <p>11 research notebooks, feature engineering, chronological backtesting with embargo and leakage guards, and model comparison.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🚨</span>
+            <div class="feature-content">
+              <h4>Telegram bot integration</h4>
+              <p>Automated market alerts and notifications via Telegram bot (requires <code>TELEGRAM_BOT_TOKEN</code>).</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Technical Architecture -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">05 /</span> Technical Architecture</h2>
+
+        <div class="detail-grid">
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Frontend</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">React + TypeScript + Vite + Tailwind dashboard, PWA, TradingView Lightweight Charts, Web Push via FCM.</p>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Backend</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">FastAPI backend, SQLAlchemy 2 models, Alembic migrations, APScheduler jobs for automated monitoring.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Database &amp; Storage</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">PostgreSQL for instruments, events, predictions, outcomes and registry; SQLite allowed for local dev.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">APIs &amp; Integrations</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">REST API, provider adapter interface (fetch/normalize/validate/dedupe/health/rate-limit), optional Yahoo/Finnhub/Alpha Vantage/FRED/Reddit providers.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Authentication &amp; Security</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">JWT access/refresh tokens in HttpOnly cookies, bcrypt password hashing, CSRF protection, role-based access (OWNER/ADMIN/RESEARCHER/VIEWER), rate limiting with Redis/in-memory fallback.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technology Stack -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">06 /</span> Technology Stack</h2>
+        <div class="stack-row reveal">
+          <span class="stack-badge">Python</span>
+          <span class="stack-badge">FastAPI</span>
+          <span class="stack-badge">PostgreSQL</span>
+          <span class="stack-badge">React</span>
+          <span class="stack-badge">TypeScript</span>
+          <span class="stack-badge">Vite</span>
+          <span class="stack-badge">Tailwind CSS</span>
+          <span class="stack-badge">PWA</span>
+          <span class="stack-badge">Machine Learning</span>
+          <span class="stack-badge">Financial Data APIs</span>
+          <span class="stack-badge">Telegram Bot API</span>
+          <span class="stack-badge">Cloud Deployment</span>
+        </div>
+      </div>
+
+      <!-- Engineering Challenges -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">07 /</span> Engineering Challenges</h2>
+        <ul class="challenge-list">
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Event Deduplication</span>
+            <h4>Near-duplicate event detection</h4>
+            <p>Content hashing plus near-duplicate detection across multiple news sources prevents the same event being scored twice in train/validation/test splits.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Leakage Guards</span>
+            <h4>Backtesting integrity</h4>
+            <p>Chronological backtesting with embargo and leakage guards ensures outcomes are computed only after future trading sessions exist.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Uncalibrated Probabilities</span>
+            <p>Model outputs are explicitly treated as uncalibrated research predictions unless a verified calibration artifact exists — preventing misleading confidence claims.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Multi-Exchange Calendars</span>
+            <p>Independent outcome maturity engines for Indian and US exchanges handle weekends, holidays and idempotent maturity runs.</p>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Future Improvements -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">08 /</span> Future Improvements</h2>
+        <ul class="feature-list mpai">
+          <li class="feature-item mpai">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>NSE/BSE exchange feeds</h4>
+              <p>Architecture documented as an authorized endpoint — not yet connected to live Indian exchange data.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Redis/Celery scale-out</h4>
+              <p>Documented extension for multi-instance deployment, not required for current operation.</p>
+            </div>
+          </li>
+          <li class="feature-item mpai">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Password reset &amp; email verification</h4>
+              <p>Architectural hooks exist, but delivery is not yet implemented.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="detail-section-desc" style="margin-top: 10px;"><strong>Status:</strong> Research-focused platform in active development. Some documented capabilities (live exchange feeds, scale-out) are planned rather than implemented.</p>
+      </div>
+
+      <!-- Project Links -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">09 /</span> Project Links</h2>
+        <div class="links-grid reveal">
+          <div class="link-card">
+            <h4>GitHub Repository</h4>
+            <p>Source code for the MarketPulseAI backend, frontend, notebooks and documentation.</p>
+            <a href="https://github.com/patelhet0507/marketpulseai" class="link-btn external" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Live Dashboard</h4>
+            <p>Hosted frontend dashboard for market intelligence research.</p>
+            <a href="https://marketpulseai-gamma.vercel.app/" class="link-btn external" target="_blank" rel="noopener noreferrer">Open Live Dashboard ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Documentation</h4>
+            <p>Architecture, API reference, deployment guide and research protocol docs.</p>
+            <a href="https://github.com/patelhet0507/marketpulseai/tree/main/docs" class="link-btn external" target="_blank" rel="noopener noreferrer">Read Docs ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-flex">
+        <div>HET PATEL — Integrated B.Tech CS &amp; AM + M.Tech Cloud @ Adani University</div>
+        <div>&copy; 2026 Het Patel</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const scrollBar = document.getElementById('scroll-bar');
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+      }, { passive: true });
+
+      const mobileToggle = document.getElementById('mobile-toggle');
+      const navLinks = document.getElementById('nav-links');
+      if (mobileToggle && navLinks) {
+        mobileToggle.addEventListener('click', () => {
+          navLinks.classList.toggle('open');
+        });
+      }
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+      } else {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>

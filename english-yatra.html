@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>English Yatra — Gamified English Learning · Het Patel Portfolio</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="English Yatra: a gamified Gujarati-to-English learning Android app using Kotlin, Jetpack Compose and Firebase. Features AI personalization, voice practice, roleplay and smart progress tracking.">
+  <meta name="keywords" content="English Yatra, gamified language learning, Kotlin, Jetpack Compose, Firebase, Het Patel, portfolio">
+  <meta name="author" content="Het Patel">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://patelhet0507.github.io/portfolio/english-yatra.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="English Yatra — Gamified English Learning">
+  <meta property="og:description" content="Case study of English Yatra, a gamified Gujarati-to-English learning Android app with AI personalization and Firebase backend.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://patelhet0507.github.io/portfolio/english-yatra.html">
+  <meta property="og:site_name" content="Het Patel Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="English Yatra — Gamified English Learning">
+  <meta name="twitter:description" content="Case study of English Yatra, a gamified Gujarati-to-English learning Android app with AI personalization and Firebase backend.">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="index.html#hero" class="brand">
+          <span class="brand-status-dot" aria-hidden="true"></span>
+          HET PATEL
+        </a>
+
+        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+          <a href="index.html#about" class="nav-link"><span>01.</span> About</a>
+          <a href="index.html#projects" class="nav-link"><span>02.</span> Projects</a>
+          <a href="index.html#experience" class="nav-link"><span>03.</span> Experience</a>
+          <a href="index.html#skills" class="nav-link"><span>04.</span> Stack</a>
+          <a href="index.html#terminal" class="nav-link"><span>05.</span> Terminal</a>
+          <a href="index.html#contact" class="nav-link"><span>06.</span> Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-cta">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
+
+  <main id="main" class="detail-page">
+
+    <!-- Detail Header -->
+    <header class="detail-header">
+      <div class="container">
+        <a href="index.html#projects" class="detail-back">← Back to Projects</a>
+
+        <div class="detail-visual" aria-hidden="true">
+          <svg viewBox="0 0 1000 420" preserveAspectRatio="none">
+            <rect width="1000" height="420" fill="#06070a"/>
+            <path d="M0 300 Q 400 60 1000 300 T 0 420 H0 Z" fill="#f59e0b" fill-opacity="0.09"/>
+            <g stroke="#f59e0b" stroke-opacity="0.35" fill="none">
+              <polyline points="20 280 90 200 160 260 230 180 300 270 370 200 440 310 510 250 580 330 650 240 720 300 790 220 860 290 930 240 980" stroke-width="2"/>
+              <circle cx="230" cy="180" r="4" fill="#f59e0b"/>
+              <circle cx="300" cy="270" r="4" fill="#f59e0b"/>
+              <circle cx="370" cy="200" r="4" fill="#f59e0b"/>
+              <circle cx="440" cy="310" r="4" fill="#f59e0b"/>
+              <circle cx="510" cy="250" r="4" fill="#f59e0b"/>
+              <circle cx="580" cy="330" r="4" fill="#f59e0b"/>
+              <circle cx="580" cy="330" r="4" fill="#f59e0b"/>
+              <circle cx="650" cy="240" r="4" fill="#f59e0b"/>
+              <circle cx="720" cy="300" r="4" fill="#f59e0b"/>
+              <circle cx="790" cy="220" r="4" fill="#f59e0b"/>
+              <circle cx="860" cy="290" r="4" fill="#f59e0b"/>
+              <circle cx="930" cy="240" r="4" fill="#f59e0b"/>
+            </g>
+            <rect x="60" y="40" width="260" height="40" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="110" width="320" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="150" width="420" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="420" y="110" width="260" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="40" width="220" height="34" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="100" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="150" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="330" width="150" height="16" rx="2" fill="#f59e0b" opacity="0.9"/>
+            <rect x="240" y="330" width="140" height="16" rx="2" fill="#141722" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <div class="detail-kicker">English Yatra · Case Study</div>
+        <h1 class="detail-title">English Yatra</h1>
+        <p class="detail-lead">
+          Gamified Gujarati-to-English learning Android app with AI personalization, voice practice, roleplay and smart progress tracking.
+        </p>
+        <div class="detail-meta">
+          <span class="detail-meta-item">Education Technology</span>
+          <span class="detail-meta-item">Android Application</span>
+          <span class="detail-meta-item">Kotlin · Jetpack Compose</span>
+          <span class="detail-meta-item">Firebase</span>
+          <span class="detail-meta-item">AI Personalization</span>
+        </div>
+        <div class="detail-actions">
+          <a href="https://kacchooisdaphoolisda.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Site ↗</a>
+          <a href="https://github.com/patelhet0507/English-Yatra" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Source Code ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="main-content" class="container reveal">
+      <!-- Overview -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">01 /</span> Project Overview</h2>
+        <p class="detail-intro">
+          English Yatra is an interactive Android application that helps Gujarati speakers progressively learn English through gamified lessons, AI personalization and immersive experiences.
+        </p>
+        <p>
+          The project demonstrates Android development with Kotlin and Jetpack Compose, Firebase backend services, and product design focused on educational technology rather than a generic language app.
+        </p>
+      </div>
+
+      <!-- Problem Statement -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">02 /</span> Problem Statement</h2>
+        <p class="detail-section-desc">
+          Gujarati speakers face limited access to quality English learning resources, leading to slow progress and low engagement with traditional language apps.
+        </p>
+        <p>
+          Why it matters: language acquisition requires consistent practice and engaging experiences. Without motivation and personalization, learners abandon apps quickly, limiting educational outcomes.
+        </p>
+      </div>
+
+      <!-- Solution -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">03 /</span> Solution</h2>
+        <p class="detail-section-desc">
+          English Yatra builds a progressive learning path from beginner (Level 0) to fluency (Level 5+), with AI-driven personalization using Firebase AI Logic (Gemini) to generate new levels dynamically. The app combines gamified lessons, voice practice, roleplay scenarios and smart progress tracking to maintain engagement.
+        </p>
+      </div>
+
+      <!-- Key Features -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">04 /</span> Key Features</h2>
+        <ul class="feature-list ey">
+          <li class="feature-item ey">
+            <span class="feature-icon">🎓</span>
+            <div class="feature-content">
+              <h4>Structured Levels</h4>
+              <p>Progressive curriculum from Level 0 (Foundations) through Level 5 (Fluency) with dynamically generated Level 6+ as learners advance, powered by Firebase AI Logic.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">📚</span>
+            <div class="feature-content">
+              <h4>Interactive Lessons & Stories</h4>
+              <p>Bite-sized lessons, bilingual stories, level assessments and a Mistakes Clinic for targeted review, with printable completion certificates.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🎙️</span>
+            <div class="feature-content">
+              <h4>Voice Practice & Roleplay</h4>
+              <p>Real-time speech recognition with waveform feedback, pronunciation practice, and bilingual TTS for Gujarati/English conversation scenarios.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🤖</span>
+            <div class="feature-content">
+              <h4>AI Tutor & Smart Tools</h4>
+              <p>Bilingual English-Gujarati tutor, grammar coach, sentence translator and vocabulary builder with saved flashcards.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🏆</span>
+            <div class="feature-content">
+              <h4>Gamification & Social</h4>
+              <p>Daily XP goals, streak tracking, gems, achievements, Reward Shop, Study Circles and live Leaderboard with dynamic mood mascot.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🔔</span>
+            <div class="feature-content">
+              <h4>Streak Protection Notifications</h4>
+              <p>Daily reminders, evening warnings and final streak-saver alerts with Doze-friendly rescheduling and quick settings shortcuts.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🔐</span>
+            <div class="feature-content">
+              <h4>Google Account Sync</h4>
+              <p>Google Sign-In via Jetpack Credential Manager syncs profile, progress and words to Cloud Firestore with per-user security rules.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Technical Architecture -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">05 /</span> Technical Architecture</h2>
+
+        <div class="detail-grid">
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Frontend</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">Kotlin, Jetpack Compose, Material 3, adaptive Compact/Medium/Expanded navigation, Coil, SpeechRecognizer, TextToSpeech, AlarmManager.</p>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Backend & AI</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">Firebase Authentication (Google Sign-In), Cloud Firestore, Firebase AI Logic (Gemini) for AI personalization, Firebase App Check for security.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Cross-Device Sync</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">Cloud sync maintains progress, words and streaks across devices while preserving local-first operation for offline use.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technology Stack -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">06 /</span> Technology Stack</h2>
+        <div class="stack-row reveal">
+          <span class="stack-badge">Kotlin</span>
+          <span class="stack-badge">Jetpack Compose</span>
+          <span class="stack-badge">Firebase Auth</span>
+          <span class="stack-badge">Firestore</span>
+          <span class="stack-badge">Firebase AI Logic</span>
+          <span class="stack-badge">Jetpack Compose Navigation</span>
+          <span class="stack-badge">Material 3</span>
+          <span class="stack-badge">Coil</span>
+          <span class="stack-badge">Firebase Cloud Messaging</span>
+          <span class="stack-badge">Android SDK</span>
+        </div>
+      </div>
+
+      <!-- Engineering Challenges -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">07 /</span> Engineering Challenges</h2>
+        <ul class="challenge-list">
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Dynamic Level Generation</span>
+            <h4>AI Level Engine</h4>
+            <p>Building a system that generates new, increasingly advanced levels based on learner performance while maintaining consistent educational content structure.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Offline-First Design</span>
+            <h4>Local State Management</h4>
+            <p>Ensuring progress, lessons and achievements persist offline using Jetpack DataStore and synchronized with Cloud Firestore when connectivity resumes.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">AI Personalization</span>
+            <h4>Context-Aware Recommendations</h4>
+            <p>Developing effective prompts for Firebase AI Logic to generate appropriate lesson content and adaptive learning paths without compromising educational quality.</p>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Future Improvements -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">08 /</span> Future Improvements</h2>
+        <ul class="feature-list ey">
+          <li class="feature-item ey">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Voice Recognition Expansion</h4>
+              <p>Enhanced speech recognition with offline capabilities and improved accent handling for diverse Gujarati speakers.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Multi-Language Support</h4>
+              <p>Extending beyond Gujarati to support other Indian languages with shared learning framework.</p>
+            </div>
+          </li>
+          <li class="feature-item ey">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Play Store Distribution</h4>
+              <p>Currently distributed via GitHub Releases with in-app APK updates; Play Store deployment planned for broader reach.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="detail-section-desc" style="margin-top: 10px;"><strong>Status:</strong> Production-ready Android app with active development on AI personalization and expanded gamification features.</p>
+      </div>
+
+      <!-- Project Links -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">09 /</span> Project Links</h2>
+        <div class="links-grid reveal">
+          <div class="link-card">
+            <h4>GitHub Repository</h4>
+            <p>Source code for the Android application, Firebase configuration and release scripts.</p>
+            <a href="https://github.com/patelhet0507/English-Yatra" class="link-btn external" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Live Site</h4>
+            <p>Hosted demo site showing the current app state and features.</p>
+            <a href="https://kacchooisdaphoolisda.vercel.app/" class="link-btn external" target="_blank" rel="noopener noreferrer">Open Live Site ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Documentation</h4>
+            <p>Architecture diagrams, API references and development guide.</p>
+            <a href="https://github.com/patelhet0507/English-Yatra/tree/main/docs" class="link-btn external" target="_blank" rel="noopener noreferrer">Read Docs ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-flex">
+        <div>HET PATEL — Integrated B.Tech CS & AM + M.Tech Cloud @ Adani University</div>
+        <div>&copy; 2026 Het Patel</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const scrollBar = document.getElementById('scroll-bar');
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+      }, { passive: true });
+
+      const mobileToggle = document.getElementById('mobile-toggle');
+      const navLinks = document.getElementById('nav-links');
+      if (mobileToggle && navLinks) {
+        mobileToggle.addEventListener('click', () => {
+          navLinks.classList.toggle('open');
+        });
+      }
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+      } else {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
