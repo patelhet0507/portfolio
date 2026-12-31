@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRACE — Browser Workflow Automation · Het Patel Portfolio</title>
+
+  <meta name="description" content="TRACE: a local-first browser automation platform that records DOM-level interactions into portable workflows, intelligently replays them and enables secure cross-device sharing via Chrome extension and web dashboard. Built with React, FastAPI, SQLAlchemy and Chrome MV3.">
+  <meta name="keywords" content="TRACE, browser automation, Chrome extension, DOM recording, Het Patel, portfolio">
+  <meta name="author" content="Het Patel">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://patelhet0507.github.io/portfolio/trace.html">
+
+  <meta property="og:title" content="TRACE — Browser Workflow Automation">
+  <meta property="og:description" content="Case study of TRACE, a local-first browser automation platform with DOM-level recording, intelligent replay and secure sharing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://patelhet0507.github.io/portfolio/trace.html">
+  <meta property="og:site_name" content="Het Patel Portfolio">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TRACE — Browser Workflow Automation">
+  <meta name="twitter:description" content="Case study of TRACE, a local-first browser automation platform with DOM-level recording, intelligent replay and secure sharing.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="nav-wrap">
+        <a href="index.html#hero" class="brand">
+          <span class="brand-status-dot" aria-hidden="true"></span>
+          HET PATEL
+        </a>
+
+        <button class="mobile-btn" id="mobile-toggle" aria-label="Toggle navigation menu">☰</button>
+
+        <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+          <a href="index.html#about" class="nav-link"><span>01.</span> About</a>
+          <a href="index.html#projects" class="nav-link"><span>02.</span> Projects</a>
+          <a href="index.html#experience" class="nav-link"><span>03.</span> Experience</a>
+          <a href="index.html#skills" class="nav-link"><span>04.</span> Stack</a>
+          <a href="index.html#terminal" class="nav-link"><span>05.</span> Terminal</a>
+          <a href="index.html#contact" class="nav-link"><span>06.</span> Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-cta">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="scroll-progress" id="scroll-bar" aria-hidden="true"></div>
+
+  <main id="main" class="detail-page">
+
+    <!-- Detail Header -->
+    <header class="detail-header">
+      <div class="container">
+        <a href="index.html#projects" class="detail-back">← Back to Projects</a>
+
+        <div class="detail-visual" aria-hidden="true">
+          <svg viewBox="0 0 1000 420" preserveAspectRatio="none">
+            <rect width="1000" height="420" fill="#06070a"/>
+            <path d="M0 300 Q 400 60 1000 300 T 0 420 H0 Z" fill="#8b5cf6" fill-opacity="0.09"/>
+            <g stroke="#8b5cf6" stroke-opacity="0.35" fill="none">
+              <polyline points="20 280 90 200 160 260 230 180 300 270 370 200 440 310 510 250 580 330 650 240 720 300 790 220 860 290 930 240 980" stroke-width="2"/>
+              <circle cx="230" cy="180" r="4" fill="#8b5cf6"/>
+              <circle cx="300" cy="270" r="4" fill="#8b5cf6"/>
+              <circle cx="370" cy="200" r="4" fill="#8b5cf6"/>
+              <circle cx="440" cy="310" r="4" fill="#8b5cf6"/>
+              <circle cx="510" cy="250" r="4" fill="#8b5cf6"/>
+              <circle cx="580" cy="330" r="4" fill="#8b5cf6"/>
+              <circle cx="580" cy="330" r="4" fill="#8b5cf6"/>
+              <circle cx="650" cy="240" r="4" fill="#8b5cf6"/>
+              <circle cx="720" cy="300" r="4" fill="#8b5cf6"/>
+              <circle cx="790" cy="220" r="4" fill="#8b5cf6"/>
+              <circle cx="860" cy="290" r="4" fill="#8b5cf6"/>
+              <circle cx="930" cy="240" r="4" fill="#8b5cf6"/>
+            </g>
+            <rect x="60" y="40" width="260" height="40" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="110" width="320" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="150" width="420" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="420" y="110" width="260" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="40" width="220" height="34" rx="4" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="100" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="720" y="150" width="220" height="24" rx="3" fill="#141722" opacity="0.6"/>
+            <rect x="60" y="330" width="150" height="16" rx="2" fill="#8b5cf6" opacity="0.9"/>
+            <rect x="240" y="330" width="140" height="16" rx="2" fill="#141722" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <div class="detail-kicker">TRACE · Case Study</div>
+        <h1 class="detail-title">TRACE</h1>
+        <p class="detail-lead">
+          Local-first browser automation platform that records DOM-level interactions into portable workflows, intelligently replays them and enables secure cross-device sharing via Chrome extension and web dashboard.
+        </p>
+        <div class="detail-meta">
+          <span class="detail-meta-item">Developer Productivity</span>
+          <span class="detail-meta-item">Chrome Extension</span>
+          <span class="detail-meta-item">DOM-Level Recording</span>
+          <span class="detail-meta-item">FastAPI · PostgreSQL</span>
+          <span class="detail-meta-item">TypeScript</span>
+        </div>
+        <div class="detail-actions">
+          <a href="https://github.com/patelhet0507/trace" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Source Code ↗</a>
+          <a href="https://patelhet0507.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Portfolio ↗</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="main-content" class="container reveal">
+      <!-- Overview -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">01 /</span> Project Overview</h2>
+        <p class="detail-intro">
+          TRACE is a local-first browser automation platform that captures DOM-level user interactions and turns them into reusable, repeatable and shareable workflows.
+        </p>
+        <p>
+          The project demonstrates Chrome extension development, React + Vite dashboard, FastAPI backend with PostgreSQL, and a privacy-conscious design that excludes passwords, OTPs and tokens from recordings.
+        </p>
+      </div>
+
+      <!-- Problem Statement -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">02 /</span> Problem Statement</h2>
+        <p class="detail-section-desc">
+          Users performing repetitive browser tasks face friction from needing to re-record actions, manage scripts locally and share workflows without exposing sensitive session data like cookies or passwords.
+        </p>
+        <p>
+          Why it matters: workflow efficiency improves with reusable components, but current solutions either store sensitive data insecurely or lack sharing capabilities that respect user privacy.
+        </p>
+      </div>
+
+      <!-- Solution -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">03 /</span> Solution</h2>
+        <p class="detail-section-desc">
+          TRACE records DOM-level interactions into portable workflows stored with semantic locators and ARIA roles rather than screen coordinates, enabling cross-device replay. The web dashboard and Chrome extension provide accounts, workflow storage, sharing and replay history without transferring cookies, passwords or login sessions.
+        </p>
+      </div>
+
+      <!-- Key Features -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">04 /</span> Key Features</h2>
+        <ul class="feature-list trace">
+          <li class="feature-item trace">
+            <span class="feature-icon">🎯</span>
+            <div class="feature-content">
+              <h4>DOM-Level Recording</h4>
+              <p>Every action captures accessible names, ARIA/implicit roles, stable attributes, semantic locator candidates, parent/neighbour context, CSS path, open-shadow-root paths, viewport and original click point.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔒</span>
+            <div class="feature-content">
+              <h4>Sensitive Data Exclusion</h4>
+              <p>Password, OTP, card, CVV, token, hidden and file fields are never read. Ordinary input values stay in memory and require explicit per-field approval before saving.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔁</span>
+            <div class="feature-content">
+              <h4>Intelligent Replay</h4>
+              <p>Elements resolved by uniqueness and confidence across multiple strategies, with visibility and enabled-state checks, DOM waiting, navigation waits, bounded retries, pause-on-ambiguity and detailed reports.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔄</span>
+            <div class="feature-content">
+              <h4>Cross-Device Safe Replay</h4>
+              <p>Replay refuses to start outside the workflow's origin, re-checks each step's origin and adapts to different viewport sizes and drifted selectors using the recipient's own session.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔐</span>
+            <div class="feature-content">
+              <h4>Secure Sharing</h4>
+              <p>256-bit capabilities stored only as HMAC-SHA256 hashes; links can expire, be revoked, be invite-only or view-only. Imports validated, quarantined and require recipient approval.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">💻</span>
+            <div class="feature-content">
+              <h4>Local-First Design</h4>
+              <p>Recording, replay and workflow management work offline in the extension. Cloud sync is an additional feature, not a requirement.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Technical Architecture -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">05 /</span> Technical Architecture</h2>
+
+        <div class="detail-grid">
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Extension</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">Chrome Manifest V3, TypeScript, React, IndexedDB, chrome.storage, durable session state, replay resolver/executor, shadow-DOM toolbar.</p>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Dashboard</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">React 19, TypeScript, Vite, Tailwind CSS, React Router, auth, overview, workflow library/details, shared-with-me, replay history, settings.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Backend</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">FastAPI, SQLAlchemy 2, Alembic, Pydantic v2, PostgreSQL (SQLite for local/tests). Users, workflows, immutable versions/steps, shares, replay runs, audit logs.</p>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--text-main); margin-bottom: 14px;">Sharing &amp; Security</h3>
+            <p class="detail-section-desc" style="margin-bottom: 16px;">256-bit share tokens as HMAC-SHA256 hashes, owner-scoped private resources, schema validation, action allowlists, URL/origin checks, credential-key scanning, quarantine before approval.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Technology Stack -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">06 /</span> Technology Stack</h2>
+        <div class="stack-row reveal">
+          <span class="stack-badge">Chrome MV3</span>
+          <span class="stack-badge">TypeScript</span>
+          <span class="stack-badge">React</span>
+          <span class="stack-badge">Vite</span>
+          <span class="stack-badge">Tailwind CSS</span>
+          <span class="stack-badge">FastAPI</span>
+          <span class="stack-badge">SQLAlchemy</span>
+          <span class="stack-badge">PostgreSQL</span>
+          <span class="stack-badge">IndexedDB</span>
+          <span class="stack-badge">JWT Auth</span>
+          <span class="stack-badge">HMAC-SHA256</span>
+        </div>
+      </div>
+
+      <!-- Engineering Challenges -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">07 /</span> Engineering Challenges</h2>
+        <ul class="challenge-list">
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Selector Stability</span>
+            <h4>Confidence-Based Resolution</h4>
+            <p>Selectors must work across viewport sizes and DOM drift; multi-strategy resolution with fallback and pause-on-ambiguity ensures replay reliability without relying on coordinates.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Sensitive Field Scanning</span>
+            <h4>Privacy-Preserving Recording</h4>
+            <p>Built-in detection of password, OTP, card and token fields with configurable per-field approval; values stored only after explicit user consent.</p>
+          </li>
+          <li class="challenge-item reveal">
+            <span class="challenge-tag">Secure Token Management</span>
+            <h4>HMAC-Hashed Share Links</h4>
+            <p>256-bit capability tokens hashed via HMAC-SHA256, returned once and stored only as hashes with per-link controls (expire, revoke, invite-only, view-only).</p>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Future Improvements -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">08 /</span> Future Improvements</h2>
+        <ul class="feature-list trace">
+          <li class="feature-item trace">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Full Chrome E2E Tests</h4>
+              <p>Automated end-to-end test suite for recording, replay and cross-device workflow sharing using Playwright-core.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Backend PostgreSQL CI</h4>
+              <p>Automated schema migrations and CI pipelines with PostgreSQL-backed test environments.</p>
+            </div>
+          </li>
+          <li class="feature-item trace">
+            <span class="feature-icon">🔲</span>
+            <div class="feature-content">
+              <h4>Password Reset &amp; Email Verification</h4>
+              <p>Architectural hooks exist but not yet implemented; planned for production deployment.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="detail-section-desc" style="margin-top: 10px;"><strong>Status:</strong> Implemented: DOM recording, intelligent replay, cross-device safe replay, local workflow management, secure sharing, FastAPI backend and React dashboard. Planned: full E2E, PostgreSQL CI, email verification.</p>
+      </div>
+
+      <!-- Project Links -->
+      <div class="detail-section">
+        <h2 class="detail-section-title"><span class="sec-num">09 /</span> Project Links</h2>
+        <div class="links-grid reveal">
+          <div class="link-card">
+            <h4>GitHub Repository</h4>
+            <p>Full source code for extension, backend, dashboard and documentation.</p>
+            <a href="https://github.com/patelhet0507/trace" class="link-btn external" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Dashboard</h4>
+            <p>Hosted React dashboard for workflow management and sharing.</p>
+            <a href="https://patelhet0507.github.io/portfolio/" class="link-btn external" target="_blank" rel="noopener noreferrer">Open Portfolio ↗</a>
+          </div>
+          <div class="link-card">
+            <h4>Documentation</h4>
+            <p>Architecture, sharing security model and status docs.</p>
+            <a href="https://github.com/patelhet0507/trace/tree/main/docs" class="link-btn external" target="_blank" rel="noopener noreferrer">Read Docs ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-flex">
+        <div>HET PATEL — Integrated B.Tech CS &amp; AM + M.Tech Cloud @ Adani University</div>
+        <div>&copy; 2026 Het Patel</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const scrollBar = document.getElementById('scroll-bar');
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+      }, { passive: true });
+
+      const mobileToggle = document.getElementById('mobile-toggle');
+      const navLinks = document.getElementById('nav-links');
+      if (mobileToggle && navLinks) {
+        mobileToggle.addEventListener('click', () => {
+          navLinks.classList.toggle('open');
+        });
+      }
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!prefersReducedMotion) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+          });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+      } else {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+      }
+    })();
+  </script>
+</body>
+</html>
