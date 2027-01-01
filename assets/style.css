@@ -225,17 +225,14 @@ body::after {
 
 /* Custom Cursor (desktop only, enabled by JS) */
 .cursor-dot, .cursor-ring {
-  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999;
-  border-radius: 50%; transform: translate(-50%, -50%);
-  opacity: 0; transition: opacity 250ms ease;
+  position: fixed; top: 0; left: 0; pointer-events: none; z-index: 10002;
+  border-radius: 50%; opacity: 0; will-change: transform;
 }
-.cursor-dot { width: 5px; height: 5px; background: var(--accent); }
-.cursor-ring {
-  width: 34px; height: 34px; border: 1px solid rgba(52, 211, 153, 0.55);
-  transition: width 200ms var(--ease), height 200ms var(--ease), opacity 250ms ease, border-color 200ms ease;
-}
+.cursor-dot { width: 6px; height: 6px; background: var(--accent); margin-left: -3px; margin-top: -3px; transition: opacity 200ms ease, width 200ms ease, height 200ms ease, margin 200ms ease; }
+.cursor-ring { width: 34px; height: 34px; border: 1px solid rgba(52,211,153,0.55); margin-left: -17px; margin-top: -17px; transition: opacity 250ms ease, width 250ms ease, height 250ms ease, margin 250ms ease, background 250ms ease, border-color 250ms ease; }
 body.cursor-active .cursor-dot, body.cursor-active .cursor-ring { opacity: 1; }
-body.cursor-hover .cursor-ring { width: 56px; height: 56px; border-color: var(--accent); }
+body.cursor-hover .cursor-ring { width: 52px; height: 52px; margin-left: -26px; margin-top: -26px; background: rgba(52,211,153,0.08); border-color: rgba(52,211,153,0.85); }
+body.cursor-hover .cursor-dot { width: 4px; height: 4px; margin-left:-2px; margin-top:-2px; }
 
 /* --------------------------------------------------------------------------
    SHARED SECTION STRUCTURE
