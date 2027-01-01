@@ -84,7 +84,6 @@
               <circle cx="440" cy="310" r="4" fill="#f59e0b"/>
               <circle cx="510" cy="250" r="4" fill="#f59e0b"/>
               <circle cx="580" cy="330" r="4" fill="#f59e0b"/>
-              <circle cx="580" cy="330" r="4" fill="#f59e0b"/>
               <circle cx="650" cy="240" r="4" fill="#f59e0b"/>
               <circle cx="720" cy="300" r="4" fill="#f59e0b"/>
               <circle cx="790" cy="220" r="4" fill="#f59e0b"/>
@@ -116,8 +115,8 @@
           <span class="detail-meta-item">AI Personalization</span>
         </div>
         <div class="detail-actions">
-          <a href="https://kacchooisdaphoolisda.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Live Site ↗</a>
-          <a href="https://github.com/patelhet0507/English-Yatra" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">View Source Code ↗</a>
+          <a href="https://github.com/patelhet0507/English-Yatra/releases" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Download APK / Releases ↗</a>
+          <a href="https://github.com/patelhet0507/English-Yatra" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View Source Code ↗</a>
         </div>
       </div>
     </header>
@@ -307,9 +306,9 @@
             <a href="https://github.com/patelhet0507/English-Yatra" class="link-btn external" target="_blank" rel="noopener noreferrer">Explore on GitHub ↗</a>
           </div>
           <div class="link-card">
-            <h4>Live Site</h4>
-            <p>Hosted demo site showing the current app state and features.</p>
-            <a href="https://kacchooisdaphoolisda.vercel.app/" class="link-btn external" target="_blank" rel="noopener noreferrer">Open Live Site ↗</a>
+            <h4>APK Releases</h4>
+            <p>Download the latest Android APK build from GitHub Releases.</p>
+            <a href="https://github.com/patelhet0507/English-Yatra/releases" class="link-btn external" target="_blank" rel="noopener noreferrer">View Releases ↗</a>
           </div>
           <div class="link-card">
             <h4>Documentation</h4>
@@ -339,7 +338,7 @@
       window.addEventListener('scroll', () => {
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        if (scrollBar) scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+        if (scrollBar) scrollBar.style.transform = 'scaleX(' + (max > 0 ? (y / max) : 0) + ')';
         if (header) header.classList.toggle('scrolled', y > 24);
       }, { passive: true });
 

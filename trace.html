@@ -80,7 +80,6 @@
               <circle cx="440" cy="310" r="4" fill="#8b5cf6"/>
               <circle cx="510" cy="250" r="4" fill="#8b5cf6"/>
               <circle cx="580" cy="330" r="4" fill="#8b5cf6"/>
-              <circle cx="580" cy="330" r="4" fill="#8b5cf6"/>
               <circle cx="650" cy="240" r="4" fill="#8b5cf6"/>
               <circle cx="720" cy="300" r="4" fill="#8b5cf6"/>
               <circle cx="790" cy="220" r="4" fill="#8b5cf6"/>
@@ -113,7 +112,7 @@
         </div>
         <div class="detail-actions">
           <a href="https://github.com/patelhet0507/trace" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Source Code ↗</a>
-          <a href="https://patelhet0507.github.io/portfolio/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Portfolio ↗</a>
+          <a href="https://github.com/patelhet0507/trace/tree/main/apps/web" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Dashboard Source ↗</a>
         </div>
       </div>
     </header>
@@ -302,8 +301,8 @@
           </div>
           <div class="link-card">
             <h4>Dashboard</h4>
-            <p>Hosted React dashboard for workflow management and sharing.</p>
-            <a href="https://patelhet0507.github.io/portfolio/" class="link-btn external" target="_blank" rel="noopener noreferrer">Open Portfolio ↗</a>
+            <p>React dashboard source in the repository's apps/web workspace.</p>
+            <a href="https://github.com/patelhet0507/trace/tree/main/apps/web" class="link-btn external" target="_blank" rel="noopener noreferrer">Inspect Dashboard Source ↗</a>
           </div>
           <div class="link-card">
             <h4>Documentation</h4>
@@ -333,7 +332,7 @@
       window.addEventListener('scroll', () => {
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        if (scrollBar) scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+        if (scrollBar) scrollBar.style.transform = 'scaleX(' + (max > 0 ? (y / max) : 0) + ')';
         if (header) header.classList.toggle('scrolled', y > 24);
       }, { passive: true });
 

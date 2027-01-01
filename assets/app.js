@@ -17,7 +17,7 @@
     requestAnimationFrame(() => {
       const y = window.scrollY;
       const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (bar) bar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+      if (bar) bar.style.transform = 'scaleX(' + (max > 0 ? (y / max) : 0) + ')';
       if (header) header.classList.toggle('scrolled', y > 24);
       ticking = false;
     });
@@ -113,7 +113,11 @@
   const pPanes = document.querySelectorAll('.preview-pane');
   pTabs.forEach(tab => tab.addEventListener('click', () => {
     const target = tab.dataset.pane;
-    pTabs.forEach(t => t.classList.toggle('active', t === tab));
+    pTabs.forEach(t => {
+      const on = t === tab;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', String(on));
+    });
     pPanes.forEach(p => p.classList.toggle('active', p.id === target));
   }));
 

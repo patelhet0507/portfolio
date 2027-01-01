@@ -381,3 +381,8 @@
   .reveal { opacity: 1; transform: none; }
   .hero-name .line span { transform: none; }
 }
+
+
+/* button reset for tech groups */
+.tech-group { width:100%; background:transparent; text-align:left; font:inherit; color:inherit; border-left:none; border-right:none; border-bottom:none; }
+.tech-group:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }

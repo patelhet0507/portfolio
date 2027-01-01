@@ -85,9 +85,10 @@ body::after {
 
 /* Scroll Progress */
 .scroll-progress {
-  position: fixed; top: 0; left: 0; height: 2px; width: 0%;
+  position: fixed; top: 0; left: 0; height: 2px; width: 100%;
   background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  z-index: 10001; transition: width 80ms linear;
+  z-index: 10001; transform: scaleX(0); transform-origin: left;
+  transition: transform 80ms linear; will-change: transform;
 }
 
 /* --------------------------------------------------------------------------
@@ -173,6 +174,17 @@ body::after {
 .btn-accent:hover { box-shadow: 0 0 30px -4px rgba(52, 211, 153, 0.45); }
 .btn-ghost { background: transparent; color: var(--text); border-color: var(--line-strong); }
 .btn-ghost:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--line-strong);
+}
+.btn-secondary:hover {
+  border-color: rgba(52, 211, 153, 0.45);
+  color: var(--text);
+  background: rgba(52, 211, 153, 0.06);
+  transform: translateY(-2px);
+}
 .btn-sm { padding: 9px 15px; font-size: 0.78rem; font-family: var(--font-mono); }
 
 /* Custom Cursor (desktop only, enabled by JS) */

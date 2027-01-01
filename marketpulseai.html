@@ -371,7 +371,7 @@
       window.addEventListener('scroll', () => {
         const y = window.scrollY;
         const max = document.documentElement.scrollHeight - window.innerHeight;
-        if (scrollBar) scrollBar.style.width = (max > 0 ? (y / max) * 100 : 0) + '%';
+        if (scrollBar) scrollBar.style.transform = 'scaleX(' + (max > 0 ? (y / max) : 0) + ')';
         if (header) header.classList.toggle('scrolled', y > 24);
       }, { passive: true });
 
