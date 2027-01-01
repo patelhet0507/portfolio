@@ -4,6 +4,18 @@
 (function () {
   'use strict';
 
+  // Preloader
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    const hide = () => preloader.classList.add('done');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) { hide(); }
+    else if (document.readyState === 'complete') { setTimeout(hide, 450); }
+    else { window.addEventListener('load', () => setTimeout(hide, 450), { once: true }); }
+    setTimeout(hide, 1800);
+  }
+
+
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const finePointer = window.matchMedia('(pointer: fine)').matches;
 
