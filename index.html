@@ -88,69 +88,92 @@
 
     <!-- ==================== HERO ==================== -->
     <section id="hero" class="hero" aria-labelledby="hero-title">
-      <div class="hero-ambient" aria-hidden="true"></div>
-      <div class="hero-grid-lines" aria-hidden="true"></div>
-      <div class="container">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-glow hero-glow-a"></div>
+        <div class="hero-glow hero-glow-b"></div>
+        <div class="hero-noise"></div>
+      </div>
+
+      <div class="container hero-shell">
+        <div class="hero-topline">
+          <p class="hero-overline">
+            <span class="status-pill"><span class="status-dot"></span>Available for internships &amp; roles</span>
+          </p>
+          <p class="hero-overline-right">CS / Applied Mathematics / Cloud Computing</p>
+        </div>
+
         <div class="hero-layout">
-          <div>
-            <div class="hero-meta">
-              <span class="status-pill"><i aria-hidden="true"></i> Available for Internships &amp; Roles</span>
-              <span>AHMEDABAD, INDIA</span>
-            </div>
-
-            <h1 id="hero-title" class="hero-name">
-              <span class="line"><span>HET</span></span>
-              <span class="line"><span>PATEL</span></span>
+          <div class="hero-content">
+            <p class="hero-kicker">Het Patel / Software Engineer</p>
+            <h1 id="hero-title" class="hero-title">
+              <span class="hero-title-line hero-title-line--italic">BUILDING</span>
+              <span class="hero-title-line hero-title-line--solid">DIGITAL</span>
+              <span class="hero-title-line hero-title-line--outline">WORLDS.</span>
             </h1>
-
             <p class="hero-statement">
               I engineer <strong>full-stack products, AI systems and cloud infrastructure</strong> that turn complex problems into software people can actually use.
             </p>
-            <p class="hero-subline">CS &amp; Applied Mathematics · M.Tech Cloud Computing · Adani University</p>
+            <p class="hero-subline">Adani University &middot; Ahmedabad, India</p>
 
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-accent magnetic">Explore Projects →</a>
-              <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">GitHub ↗</a>
-              <a href="assets/Het-Patel-Resume.pdf" class="btn btn-ghost magnetic" download>Resume ↓</a>
-            </div>
-
-            <div class="hero-socials" aria-label="Social links">
-              <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer">GitHub</a>
-              <span>/</span>
-              <a href="https://www.linkedin.com/in/het-patel-6b2514376" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <span>/</span>
-              <a href="https://leetcode.com/u/patelhet0507" target="_blank" rel="noopener noreferrer">LeetCode</a>
-              <span>/</span>
-              <a href="mailto:patelhet.0507@gmail.com">Email</a>
+              <a href="#projects" class="btn btn-accent magnetic">Explore Projects &#8599;</a>
+              <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer" class="btn btn-ghost magnetic">GitHub &#8599;</a>
+              <a href="assets/Het-Patel-Resume.pdf" class="btn btn-ghost magnetic" download>Resume &#8595;</a>
             </div>
           </div>
 
-          <div class="hero-stage" id="hero-stage" aria-label="Interactive holographic computing core visualization">
-            <div class="hero-corner tl"></div><div class="hero-corner tr"></div>
-            <div class="hero-corner bl"></div><div class="hero-corner br"></div>
-
-            <div class="hero-fallback" aria-hidden="true">
-              <svg viewBox="0 0 400 400" fill="none">
-                <circle cx="200" cy="200" r="140" stroke="#34d399" stroke-opacity="0.18"/>
-                <circle cx="200" cy="200" r="106" stroke="#22d3ee" stroke-opacity="0.22" stroke-dasharray="4 8"/>
-                <polygon points="200,80 304,140 304,260 200,320 96,260 96,140" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.2"/>
-                <polygon points="200,110 278,155 278,245 200,290 122,245 122,155" stroke="#22d3ee" stroke-opacity="0.38"/>
-                <path d="M200 80L200 320M96 140L304 260M304 140L96 260" stroke="#34d399" stroke-opacity="0.18"/>
-                <circle cx="200" cy="80" r="3.5" fill="#34d399"/><circle cx="304" cy="140" r="3.5" fill="#34d399"/>
-                <circle cx="304" cy="260" r="3.5" fill="#34d399"/><circle cx="200" cy="320" r="3.5" fill="#34d399"/>
-                <circle cx="96" cy="260" r="3.5" fill="#34d399"/><circle cx="96" cy="140" r="3.5" fill="#34d399"/>
-              </svg>
+          <div class="hero-visual">
+            <div class="hero-stage" id="hero-stage" aria-label="Interactive 3D iridescent sculpture">
+              <div class="hero-stage-frame" aria-hidden="true">
+                <span class="corner tl"></span><span class="corner tr"></span>
+                <span class="corner bl"></span><span class="corner br"></span>
+              </div>
+              <div class="hero-fallback" aria-hidden="true">
+                <svg viewBox="0 0 600 600" fill="none">
+                  <defs>
+                    <radialGradient id="orbG" cx="35%" cy="30%" r="65%">
+                      <stop offset="0%" stop-color="#f3d6ff"/>
+                      <stop offset="35%" stop-color="#b98ae0"/>
+                      <stop offset="70%" stop-color="#5f6fb8"/>
+                      <stop offset="100%" stop-color="#1a1a22"/>
+                    </radialGradient>
+                  </defs>
+                  <ellipse cx="300" cy="470" rx="220" ry="40" fill="#000" opacity="0.45"/>
+                  <circle cx="300" cy="280" r="170" fill="url(#orbG)" opacity="0.9"/>
+                  <ellipse cx="255" cy="225" rx="55" ry="35" fill="#fff" opacity="0.18"/>
+                </svg>
+              </div>
+              <canvas id="hero-canvas" role="img" aria-label="Interactive 3D iridescent sculpture that responds to pointer movement"></canvas>
+              <div class="hero-stage-label">
+                <span class="label-left">IRIDESCENT / 01</span>
+                <span class="label-right">DRAG THE LIGHT</span>
+              </div>
             </div>
-            <canvas id="hero-canvas" aria-hidden="true"></canvas>
-            <div class="hero-stage-label"><b>HOLOGRAPHIC CORE</b>3D · WEBGL · POINTER-REACTIVE</div>
           </div>
         </div>
-      </div>
 
-      <a href="#about" class="scroll-cue" aria-label="Scroll to About">
-        <span>SCROLL</span>
-        <span class="scroll-cue-track"></span>
-      </a>
+        <div class="hero-bottom">
+          <div class="hero-socials">
+            <a href="https://github.com/patelhet0507" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hero-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/het-patel-6b2514376" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hero-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://leetcode.com/u/patelhet0507" target="_blank" rel="noopener noreferrer" aria-label="LeetCode" class="hero-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
+            </a>
+            <a href="mailto:patelhet.0507@gmail.com" aria-label="Email" class="hero-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+          <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+            <span class="scroll-cue-line"></span>
+            <span class="scroll-cue-text">Scroll</span>
+          </a>
+          <p class="hero-coord">23.02° N / 72.57° E</p>
+        </div>
+      </div>
     </section>
 
     <!-- ==================== ABOUT ==================== -->

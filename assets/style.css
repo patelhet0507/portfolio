@@ -4,11 +4,11 @@
    ========================================================================== */
 
 :root {
-  --bg: #050608;
-  --bg-deep: #030406;
-  --surface: #0b0d12;
-  --surface-2: #10131b;
-  --surface-3: #161a24;
+  --bg: #050505;
+  --bg-deep: #000000;
+  --surface: #0c0c0f;
+  --surface-2: #121216;
+  --surface-3: #18181d;
   --line: rgba(255, 255, 255, 0.075);
   --line-strong: rgba(255, 255, 255, 0.16);
 
@@ -44,7 +44,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
-  background: var(--bg);
+  background: #050505;
   color: var(--text-muted);
   font-family: var(--font-body);
   font-size: 16px;
