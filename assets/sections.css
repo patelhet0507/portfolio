@@ -386,3 +386,83 @@
 /* button reset for tech groups */
 .tech-group { width:100%; background:transparent; text-align:left; font:inherit; color:inherit; border-left:none; border-right:none; border-bottom:none; }
 .tech-group:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* ===== Hero polish ===== */
+.hero-stage {
+  box-shadow: 0 0 0 1px rgba(52,211,153,0.08), 0 30px 100px rgba(0,0,0,0.45), 0 0 120px rgba(52,211,153,0.06);
+}
+.hero-stage::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse 60% 50% at 50% 40%, rgba(52,211,153,0.08), transparent 70%);
+  pointer-events: none;
+}
+.hero-name .line:last-child span {
+  -webkit-text-stroke: 1.6px rgba(244,245,247,0.62);
+}
+.hero-statement strong { color: #dff7ee; font-weight: 500; }
+.hero-meta .status-pill { backdrop-filter: blur(6px); }
+
+/* Smoother section entry */
+.section { position: relative; }
+.section-head { margin-bottom: 52px; }
+
+/* Project product feel */
+.flagship:hover { border-color: rgba(52,211,153,0.22); }
+.showcase { transition: transform 350ms var(--ease), border-color var(--t), box-shadow var(--t); }
+.showcase:hover { transform: translateY(-6px); box-shadow: 0 24px 70px rgba(0,0,0,0.28); }
+.showcase-visual svg { transition: transform 700ms var(--ease); }
+.showcase:hover .showcase-visual svg { transform: scale(1.03); }
+.archive-row { transition: background var(--t), padding-left var(--t); }
+.archive-row:hover { background: rgba(255,255,255,0.015); padding-left: 6px; }
+.prior-item { transition: transform var(--t), border-color var(--t), background var(--t); }
+.prior-item:hover { transform: translateY(-4px); border-color: rgba(255,255,255,0.16); background: rgba(255,255,255,0.02); }
+
+/* Contact polish */
+.contact-form input:focus, .contact-form textarea:focus { box-shadow: 0 0 0 3px rgba(52,211,153,0.08); }
+
+/* Mobile refinements */
+@media (max-width: 768px) {
+  .hero { min-height: auto; padding-top: 110px; padding-bottom: 48px; }
+  .hero-layout { min-height: auto; gap: 28px; }
+  .hero-stage { max-width: 100%; aspect-ratio: 1 / 1; }
+  .hero-name { font-size: clamp(3.2rem, 16vw, 5.2rem); }
+  .hero-statement { font-size: 1rem; max-width: none; }
+  .section { padding: 72px 0; }
+  .section-head { grid-template-columns: 1fr; gap: 10px; margin-bottom: 34px; }
+  .flagship-body { padding: 22px; }
+  .flagship-meta { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .showcase-body { padding: 20px; }
+  .archive-row { grid-template-columns: 40px 1fr; gap: 8px 14px; padding: 20px 0; }
+  .archive-num { grid-row: 1 / 2; }
+  .archive-name { grid-column: 2; }
+  .archive-desc { grid-column: 1 / -1; }
+  .archive-links { grid-column: 1 / -1; justify-content: flex-start; }
+  .prior-grid { grid-template-columns: 1fr; }
+  .achievements-grid { grid-template-columns: 1fr; }
+  .achievement-card { border-right: none; border-bottom: 1px solid var(--line); }
+  .contact-layout { gap: 28px; }
+  .detail-page { padding-top: 100px; }
+  .detail-title { font-size: clamp(2.2rem, 9vw, 3.8rem); }
+  .detail-grid { grid-template-columns: 1fr; }
+  .detail-visual { height: 200px; }
+}
+@media (max-width: 480px) {
+  .container { width: min(100% - 32px, var(--container)); }
+  .hero-actions { flex-direction: column; align-items: flex-start; }
+  .hero-actions .btn { width: 100%; }
+  .flagship-meta { grid-template-columns: 1fr; }
+  .hero-meta { flex-direction: column; align-items: flex-start; }
+}
+
+/* Next project nav */
+.next-project {
+  margin-top: 28px; padding: 28px 0 8px;
+  border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+}
+.next-project-label { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-dim); }
+.next-project-link { font-family: var(--font-display); font-size: clamp(1.2rem,2.5vw,1.8rem); font-weight: 700; color: var(--text); }
+.next-project-link:hover { color: var(--accent); }
+.next-project-link span { color: var(--accent); display: inline-block; transition: transform var(--t); }
+.next-project-link:hover span { transform: translateX(6px); }
